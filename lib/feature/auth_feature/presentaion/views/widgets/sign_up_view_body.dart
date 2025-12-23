@@ -1,0 +1,59 @@
+import 'package:flutter/material.dart';
+import 'package:otlob/core/consts/consts.dart';
+import 'package:otlob/core/widgets/custom_app_bar.dart';
+import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
+import 'package:otlob/core/widgets/custom_text_form_feild.dart';
+import 'package:otlob/core/widgets/custom_text_form_feild_for_password.dart';
+import 'package:otlob/feature/auth_feature/presentaion/views/widgets/condition_widget.dart';
+import 'package:otlob/feature/auth_feature/presentaion/views/widgets/have_or_create_new_account.dart';
+
+class SignUPViewBody extends StatelessWidget {
+  const SignUPViewBody({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: customAppBar(title: 'تسجيل دخول', wantedIconBack: true),
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: kHoriztailPadding),
+          child: Column(
+            children: [
+              SizedBox(height: 12),
+
+              CustomTextFormFeild(
+                hint: 'الاسم كامل',
+                textInputType: TextInputType.name,
+              ),
+              SizedBox(height: 16),
+              CustomTextFormFeild(
+                hint: 'البريد الإلكتروني',
+                textInputType: TextInputType.emailAddress,
+              ),
+              SizedBox(height: 16),
+              CustomTextFormFeild(
+                hint: 'ؤقم الهاتف',
+                textInputType: TextInputType.phone,
+              ),
+              SizedBox(height: 16),
+              CustomTextFormFieldForPasswoed(),
+
+              SizedBox(height: 16),
+              CondtionWidget(onChanged: (value) {}),
+              SizedBox(height: 16),
+              CustomTextBottomWithBackground(text: 'إنشاء حساب جديد'),
+              SizedBox(height: 16),
+              CustomHaveOrCreateNewAcountTextWidget(
+                fristText: 'تمتلك حساب بالفعل ؟ ',
+                secondText: 'تسجيل دخول',
+                onTap: () {
+                  Navigator.pop(context);
+                },
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
