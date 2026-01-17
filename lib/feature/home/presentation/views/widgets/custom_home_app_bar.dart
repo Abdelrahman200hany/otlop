@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:otlob/core/utils/app_style.dart';
-import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/core/widgets/notication_icon_bottom.dart';
 
 class CustomHomeAppBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomHomeAppBar({super.key});
@@ -11,6 +10,11 @@ class CustomHomeAppBar extends StatelessWidget implements PreferredSizeWidget {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 10),
       child: AppBar(
+      
+        // elevation: 0,
+        backgroundColor: Colors.white,
+          forceMaterialTransparency:true,
+          // useDefaultSemanticsOrder:false,
         leading: Container(
           height: 44,
           width: 44,
@@ -36,20 +40,7 @@ class CustomHomeAppBar extends StatelessWidget implements PreferredSizeWidget {
         ),
 
         actions: [
-          Container(
-            height: 33,
-            width: 33,
-            decoration: ShapeDecoration(
-              color: const Color(0xFFEEF8ED),
-              shape: OvalBorder(),
-            ),
-            child: Center(
-              child: IconButton(
-                onPressed: () {},
-                icon: SvgPicture.asset(Assets.imageClock),
-              ),
-            ),
-          ),
+          NoticationIconBottom(),
         ],
       ),
     );

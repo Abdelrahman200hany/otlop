@@ -1,0 +1,64 @@
+import 'package:flutter/material.dart';
+import 'package:otlob/core/utils/app_style.dart';
+import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
+
+class NewestFoodItem extends StatelessWidget {
+  const NewestFoodItem({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 100,
+      child: Row(
+        children: [
+          AspectRatio(
+            aspectRatio: 3.5 / 2.7,
+            child: Container(
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(12),
+                image: DecorationImage(
+                  image: AssetImage(Assets.imagePazzi),
+                  fit: BoxFit.fill,
+                ),
+              ),
+            ),
+          ),
+          SizedBox(width: 30),
+          Expanded(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'بيتزا التوت من جوش',
+                  style: AppStyle.styleSemiBold18(context),
+                ),
+                SizedBox(height: 4),
+                Text(
+                  'مقهى الطعام الغربي',
+                  style: AppStyle.styleSRegular12(context),
+                ),
+                SizedBox(height: 8),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  children: [
+                    Text(
+                      '(124 تقيمات )',
+                      style: AppStyle.styleSRegular12(context),
+                    ),
+                    SizedBox(width: 10),
+                    Rating(),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+

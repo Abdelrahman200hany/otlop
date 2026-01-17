@@ -1,0 +1,23 @@
+import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_item.dart';
+
+class TheMostPopularItemPlate extends StatelessWidget {
+  const TheMostPopularItemPlate({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 185,
+      
+      child: ListView.builder(
+      physics: BouncingScrollPhysics(),
+        scrollDirection: Axis.horizontal,
+        itemCount: 8,
+        itemBuilder: (context, index) => Padding(
+          padding: EdgeInsets.only(left: 12),
+          child: MostPopularFoodItem(containerHight: 90,containerWidth:170 ),
+        ),
+      ),
+    );
+  }
+}

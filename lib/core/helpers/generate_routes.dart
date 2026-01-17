@@ -4,7 +4,11 @@ import 'package:otlob/feature/auth_feature/presentaion/views/create_new_password
 import 'package:otlob/feature/auth_feature/presentaion/views/forget_password_view.dart';
 import 'package:otlob/feature/auth_feature/presentaion/views/otp_view.dart';
 import 'package:otlob/feature/auth_feature/presentaion/views/sign_up_view.dart';
+import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
+import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
+import 'package:otlob/feature/home/presentation/views/search_view.dart';
+import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/on_boarding/presentation/views/on_boarding_view.dart';
 import 'package:otlob/feature/splash/presentation/views/splash_view.dart';
 
@@ -30,6 +34,16 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       );
     case HomeView.routeName:
       return MaterialPageRoute(builder: (context) => const HomeView());
+    case SearchView.routeName:
+      return MaterialPageRoute(builder: (context) => const SearchView());
+    case CatogryView.routeName:
+      return MaterialPageRoute(builder: (context) => const CatogryView());
+    case SeeAllProduct.routeName:
+      return MaterialPageRoute(builder: (context) => const SeeAllProduct());
+    case ProductItemDetailsView.routeName:
+      return MaterialPageRoute(
+        builder: (context) => const ProductItemDetailsView(),
+      );
 
     default:
       return MaterialPageRoute(builder: (context) => const SplashView());

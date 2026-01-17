@@ -1,0 +1,25 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
+import 'package:otlob/core/utils/assets.dart';
+
+class NoticationIconBottom extends StatelessWidget {
+  const NoticationIconBottom({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      height: 33,
+      width: 33,
+      decoration: ShapeDecoration(
+        color: const Color(0xFFEEF8ED),
+        shape: OvalBorder(),
+      ),
+      child: Center(
+        child: IconButton(
+          onPressed: () {},
+          icon: SvgPicture.asset(Assets.imageClock),
+        ),
+      ),
+    );
+  }
+}
