@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/assets.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/auth_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
 import 'package:otlob/feature/on_boarding/presentation/views/on_boarding_view.dart';
 
 class SplashViewBody extends StatefulWidget {
@@ -27,7 +27,10 @@ class _SplashViewBodyState extends State<SplashViewBody> {
         child: ZoomIn(
           curve: Curves.bounceIn,
           duration: Duration(seconds: 3),
-          child: Image.asset(Assets.imageLogo2, fit: BoxFit.scaleDown),
+          child: SizedBox(
+            height: 300,
+            width: 300,
+            child: Image.asset(Assets.imageLogo2, fit: BoxFit.scaleDown)),
         ),
       ),
     );

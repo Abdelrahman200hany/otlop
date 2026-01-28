@@ -9,7 +9,7 @@ class SeeAllProductView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(title: 'اشهر الماكلوات', wantedIconBack: true),
+      appBar: CustomAppBar(title: 'اشهر الماكلوات', wantedIconBack: true),
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: 16, vertical: 30),
         child: GridView.builder(

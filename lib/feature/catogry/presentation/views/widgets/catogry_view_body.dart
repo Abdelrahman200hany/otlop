@@ -10,7 +10,7 @@ class CatogryViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      appBar: customAppBar(
+      appBar: CustomAppBar(
         title: 'المتجات',
         wantedNotacationBottomIcon: true,
         wantedIconBack: true,

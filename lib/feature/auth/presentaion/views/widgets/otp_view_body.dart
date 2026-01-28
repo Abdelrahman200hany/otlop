@@ -5,8 +5,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/core/widgets/custom_text_bottom.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/create_new_password_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/otp_list.dart';
+import 'package:otlob/feature/auth/presentaion/views/create_new_password_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/otp_list.dart';
 
 class OtpViewBody extends StatelessWidget {
   const OtpViewBody({super.key});
@@ -14,7 +14,7 @@ class OtpViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(title: 'التحقق من الرمز', wantedIconBack: true),
+      appBar: CustomAppBar(title: 'التحقق من الرمز', wantedIconBack: true),
       body: SingleChildScrollView(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: kHoriztailPadding),

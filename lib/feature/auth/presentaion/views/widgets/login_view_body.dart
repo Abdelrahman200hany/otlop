@@ -9,10 +9,10 @@ import 'package:otlob/core/widgets/custom_text_bottom.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild_for_password.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/forget_password_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/sign_up_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/custom_divider.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/have_or_create_new_account.dart';
+import 'package:otlob/feature/auth/presentaion/views/forget_password_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/custom_divider.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/have_or_create_new_account.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
 
 class LoginViewBody extends StatelessWidget {
@@ -21,7 +21,7 @@ class LoginViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(title: 'تسجيل دخول'),
+      appBar: CustomAppBar(title: 'تسجيل دخول'),
       body: SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: kHoriztailPadding),

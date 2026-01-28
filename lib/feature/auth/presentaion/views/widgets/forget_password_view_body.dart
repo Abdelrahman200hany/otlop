@@ -4,7 +4,7 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/otp_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/otp_view.dart';
 
 class ForgetPasswordViewBody extends StatelessWidget {
   const ForgetPasswordViewBody({super.key});
@@ -12,7 +12,7 @@ class ForgetPasswordViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(title: 'نسيان كلمة المرور', wantedIconBack: true),
+      appBar: CustomAppBar(title: 'نسيان كلمة المرور', wantedIconBack: true),
       body: SingleChildScrollView(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: kHoriztailPadding),

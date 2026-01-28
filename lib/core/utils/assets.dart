@@ -34,6 +34,10 @@ class Assets {
   /// assets/image/filtering.svg
   static const String imageFiltering = "assets/image/filtering.svg";
 
+  /// Assets for imageLocation
+  /// assets/image/location.svg
+  static const String imageLocation = "assets/image/location.svg";
+
   /// Assets for imageLogo2
   /// assets/image/logo2.png
   static const String imageLogo2 = "assets/image/logo2.png";
@@ -41,6 +45,10 @@ class Assets {
   /// Assets for imageLogooo2
   /// assets/image/logooo2.svg
   static const String imageLogooo2 = "assets/image/logooo2.svg";
+
+  /// Assets for imageMastercard
+  /// assets/image/Mastercard.svg
+  static const String imageMastercard = "assets/image/Mastercard.svg";
 
   /// Assets for imageOnBoarding1
   /// assets/image/onBoarding1.png
@@ -93,5 +101,9 @@ class Assets {
   /// Assets for imageStartRating
   /// assets/image/start_rating.svg
   static const String imageStartRating = "assets/image/start_rating.svg";
+
+  /// Assets for imageVisa
+  /// assets/image/Visa.svg
+  static const String imageVisa = "assets/image/Visa.svg";
 }
 

@@ -9,7 +9,7 @@ class SearchViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(
+      appBar: CustomAppBar(
         title: 'ابحث عن ما تريده',
         wantedIconBack: true,
         wantedNotacationBottomIcon: true,

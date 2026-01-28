@@ -4,8 +4,8 @@ import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild_for_password.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/condition_widget.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/have_or_create_new_account.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/condition_widget.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/have_or_create_new_account.dart';
 
 class SignUPViewBody extends StatelessWidget {
   const SignUPViewBody({super.key});
@@ -13,7 +13,7 @@ class SignUPViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customAppBar(title: 'تسجيل دخول', wantedIconBack: true),
+      appBar: CustomAppBar(title: 'تسجيل دخول', wantedIconBack: true),
       body: SingleChildScrollView(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: kHoriztailPadding),

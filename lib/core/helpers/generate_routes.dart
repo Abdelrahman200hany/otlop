@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/auth_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/create_new_password_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/forget_password_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/otp_view.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/sign_up_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/create_new_password_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/forget_password_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/otp_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
+import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
@@ -34,6 +35,8 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       );
     case HomeView.routeName:
       return MaterialPageRoute(builder: (context) => const HomeView());
+    case CheckOutView.routeName:
+      return MaterialPageRoute(builder: (context) => const CheckOutView());
     case SearchView.routeName:
       return MaterialPageRoute(builder: (context) => const SearchView());
     case CatogryView.routeName:

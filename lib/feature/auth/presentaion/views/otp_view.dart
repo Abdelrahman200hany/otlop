@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/otp_view_body.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/otp_view_body.dart';
 
 class OtpView extends StatelessWidget {
   const OtpView({super.key});

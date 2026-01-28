@@ -5,6 +5,7 @@ import 'package:otlob/core/helpers/generate_routes.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
+// import 'package:otlob/feature/splash/presentation/views/splash_view.dart';
 import 'package:otlob/generated/l10n.dart';
 
 void main() async {
@@ -23,14 +24,14 @@ class Otlop extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp            (
       // locale: DevicePreview.locale(context),
       builder: DevicePreview.appBuilder,
 
       localizationsDelegates: [
         S.delegate,
         GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,    
         GlobalCupertinoLocalizations.delegate,
       ],
       supportedLocales: S.delegate.supportedLocales,

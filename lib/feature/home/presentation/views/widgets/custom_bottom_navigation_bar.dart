@@ -17,7 +17,7 @@ class _CustomBottomNavigationBarState extends State<CustomBottomNavigationBar> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 375,
+      // width: 375,
       height: 70,
       decoration: ShapeDecoration(
         color: Colors.white,

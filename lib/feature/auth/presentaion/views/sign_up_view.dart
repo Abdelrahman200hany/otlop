@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/sign_up_view_body.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/sign_up_view_body.dart';
 
 class SignUPView extends StatelessWidget {
   const SignUPView({super.key});

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/widgets/auth_veiw_body.dart';
+import 'package:otlob/feature/auth/presentaion/views/widgets/auth_veiw_body.dart';
 
 class AuthView extends StatelessWidget {
   const AuthView({super.key});

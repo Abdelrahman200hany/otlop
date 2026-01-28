@@ -4,7 +4,7 @@ import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
-import 'package:otlob/feature/auth_feature/presentaion/views/auth_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
 
 class NavigationOnBoadingBottom extends StatelessWidget {
   const NavigationOnBoadingBottom({

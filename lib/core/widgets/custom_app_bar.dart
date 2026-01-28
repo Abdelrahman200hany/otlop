@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/widgets/notication_icon_bottom.dart';
 
-class customAppBar extends StatelessWidget implements PreferredSizeWidget {
-  const customAppBar({
+class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
+  const CustomAppBar({
     super.key,
     required this.title,
     this.wantedIconBack = false,
