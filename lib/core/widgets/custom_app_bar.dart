@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/widgets/notication_icon_bottom.dart';
+import 'package:otlob/feature/notification/presentation/views/notifiacation_view.dart';
 
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomAppBar({
@@ -34,9 +35,16 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
           ).copyWith(color: const Color(0xFF0C0D0D)),
         ),
         centerTitle: true,
+        forceMaterialTransparency: true,
 
         actions: [
-          wantedNotacationBottomIcon ? NoticationIconBottom() : SizedBox(),
+          wantedNotacationBottomIcon
+              ? NoticationIconBottom(
+                  onPressed: () {
+                    Navigator.pushNamed(context, NotificationView.routeName);
+                  },
+                )
+              : SizedBox(),
         ],
       ),
     );

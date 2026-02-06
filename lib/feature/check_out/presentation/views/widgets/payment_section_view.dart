@@ -56,11 +56,6 @@ class PaymentSectionView extends StatelessWidget {
                 ),
               ],
             ),
-                   SizedBox(height: 14),
-                   Row(
-                    children: [
-                    ],
-                   )
           ],
         ),
       ),

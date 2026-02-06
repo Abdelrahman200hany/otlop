@@ -22,6 +22,10 @@ class Assets {
   /// assets/image/bold/user.svg
   static const String imageBoldUser = "assets/image/bold/user.svg";
 
+  /// Assets for imageCamera
+  /// assets/image/Camera.svg
+  static const String imageCamera = "assets/image/Camera.svg";
+
   /// Assets for imageClock
   /// assets/image/clock.svg
   static const String imageClock = "assets/image/clock.svg";
@@ -66,6 +70,10 @@ class Assets {
   /// assets/image/outline/catogy.svg
   static const String imageOutlineCatogy = "assets/image/outline/catogy.svg";
 
+  /// Assets for imageOutlineExit
+  /// assets/image/outline/exit.svg
+  static const String imageOutlineExit = "assets/image/outline/exit.svg";
+
   /// Assets for imageOutlineHome
   /// assets/image/outline/home.svg
   static const String imageOutlineHome = "assets/image/outline/home.svg";
@@ -85,6 +93,42 @@ class Assets {
   /// Assets for imagePazzi
   /// assets/image/pazzi.png
   static const String imagePazzi = "assets/image/pazzi.png";
+
+  /// Assets for imageProfileArrowRight
+  /// assets/image/profile/arrow-right.svg
+  static const String imageProfileArrowRight = "assets/image/profile/arrow-right.svg";
+
+  /// Assets for imageProfileBox
+  /// assets/image/profile/box.svg
+  static const String imageProfileBox = "assets/image/profile/box.svg";
+
+  /// Assets for imageProfileEmptyWallet
+  /// assets/image/profile/empty-wallet.svg
+  static const String imageProfileEmptyWallet = "assets/image/profile/empty-wallet.svg";
+
+  /// Assets for imageProfileGlobal
+  /// assets/image/profile/global.svg
+  static const String imageProfileGlobal = "assets/image/profile/global.svg";
+
+  /// Assets for imageProfileHeart
+  /// assets/image/profile/heart.svg
+  static const String imageProfileHeart = "assets/image/profile/heart.svg";
+
+  /// Assets for imageProfileInfoCircle
+  /// assets/image/profile/info-circle.svg
+  static const String imageProfileInfoCircle = "assets/image/profile/info-circle.svg";
+
+  /// Assets for imageProfileMagicpen
+  /// assets/image/profile/magicpen.svg
+  static const String imageProfileMagicpen = "assets/image/profile/magicpen.svg";
+
+  /// Assets for imageProfileNotification
+  /// assets/image/profile/notification.svg
+  static const String imageProfileNotification = "assets/image/profile/notification.svg";
+
+  /// Assets for imageProfileUser
+  /// assets/image/profile/user.svg
+  static const String imageProfileUser = "assets/image/profile/user.svg";
 
   /// Assets for imageResturant
   /// assets/image/resturant.png

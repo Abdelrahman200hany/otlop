@@ -13,7 +13,7 @@ import 'package:otlob/feature/auth/presentaion/views/forget_password_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/widgets/custom_divider.dart';
 import 'package:otlob/feature/auth/presentaion/views/widgets/have_or_create_new_account.dart';
-import 'package:otlob/feature/home/presentation/views/home_view.dart';
+import 'package:otlob/feature/home/presentation/views/main_view.dart';
 
 class LoginViewBody extends StatelessWidget {
   const LoginViewBody({super.key});
@@ -50,7 +50,7 @@ class LoginViewBody extends StatelessWidget {
               CustomTextBottomWithBackground(
                 text: 'تسجيل دخول',
                 ontap: () {
-                  Navigator.pushNamed(context, HomeView.routeName);
+                  Navigator.pushNamed(context, MainView.routeName);
                 },
               ),
               SizedBox(height: 32),

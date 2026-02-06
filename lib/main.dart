@@ -4,7 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:otlob/core/helpers/generate_routes.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/app_color.dart';
-import 'package:otlob/feature/home/presentation/views/home_view.dart';
+import 'package:otlob/feature/home/presentation/views/main_view.dart';
 // import 'package:otlob/feature/splash/presentation/views/splash_view.dart';
 import 'package:otlob/generated/l10n.dart';
 
@@ -39,7 +39,7 @@ class Otlop extends StatelessWidget {
       debugShowCheckedModeBanner: false,
 
       onGenerateRoute: onGenerateRoute,
-      initialRoute: HomeView.routeName,
+      initialRoute: MainView.routeName,
       theme: ThemeData(
         colorScheme: ColorScheme.light(primary: AppColor.kPrimaryColor),
         scaffoldBackgroundColor: Colors.white,

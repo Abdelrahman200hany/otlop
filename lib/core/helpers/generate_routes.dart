@@ -6,11 +6,13 @@ import 'package:otlob/feature/auth/presentaion/views/otp_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
-import 'package:otlob/feature/home/presentation/views/home_view.dart';
+import 'package:otlob/feature/home/presentation/views/main_view.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
+import 'package:otlob/feature/notification/presentation/views/notifiacation_view.dart';
 import 'package:otlob/feature/on_boarding/presentation/views/on_boarding_view.dart';
+import 'package:otlob/feature/profile/presentaion/views/profile_view.dart';
 import 'package:otlob/feature/splash/presentation/views/splash_view.dart';
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
@@ -33,8 +35,8 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       return MaterialPageRoute(
         builder: (context) => const CreateNewPasswordView(),
       );
-    case HomeView.routeName:
-      return MaterialPageRoute(builder: (context) => const HomeView());
+    case MainView.routeName:
+      return MaterialPageRoute(builder: (context) => const MainView());
     case CheckOutView.routeName:
       return MaterialPageRoute(builder: (context) => const CheckOutView());
     case SearchView.routeName:
@@ -47,7 +49,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       return MaterialPageRoute(
         builder: (context) => const ProductItemDetailsView(),
       );
+    case ProfileView.routeName:
+      return MaterialPageRoute(builder: (context) => const ProfileView());
 
+    case NotificationView.routeName:
+      return MaterialPageRoute(builder: (context) => const NotificationView());
     default:
       return MaterialPageRoute(builder: (context) => const SplashView());
   }

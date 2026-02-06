@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/newest_food_item.dart';
 
 class NewestFoodItemList extends StatelessWidget {
@@ -11,7 +12,11 @@ class NewestFoodItemList extends StatelessWidget {
 
       itemBuilder: (context, index) => Padding(
         padding: const EdgeInsets.only(bottom: 12),
-        child: NewestFoodItem(),
+        child: GestureDetector(
+          onTap: (){
+            Navigator.pushNamed(context, ProductItemDetailsView.routeName);
+          },
+          child: NewestFoodItem()),
       ),
     );
   }

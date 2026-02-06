@@ -3,7 +3,9 @@ import 'package:flutter_svg/svg.dart';
 import 'package:otlob/core/utils/assets.dart';
 
 class NoticationIconBottom extends StatelessWidget {
-  const NoticationIconBottom({super.key});
+  const NoticationIconBottom({super.key, this.onPressed});
+  
+  final void Function()? onPressed;
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +18,7 @@ class NoticationIconBottom extends StatelessWidget {
       ),
       child: Center(
         child: IconButton(
-          onPressed: () {},
+          onPressed: onPressed,
           icon: SvgPicture.asset(Assets.imageClock),
         ),
       ),

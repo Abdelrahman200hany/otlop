@@ -1,10 +1,12 @@
+
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/domain/entries/bottom_navigation_bar_item_entity.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/navigation_bar_item.dart';
 
 class CustomBottomNavigationBar extends StatefulWidget {
-  const CustomBottomNavigationBar({super.key});
-
+  const CustomBottomNavigationBar({super.key, required this.onItemSelected,});
+  final ValueChanged<int> onItemSelected;
+  // final int selectedIndex;
   @override
   State<CustomBottomNavigationBar> createState() =>
       _CustomBottomNavigationBarState();
@@ -37,17 +39,17 @@ class _CustomBottomNavigationBarState extends State<CustomBottomNavigationBar> {
         ],
       ),
       child: Row(
-        
-        
         children: items.asMap().entries.map((e) {
           int index = e.key;
-         var  item = e.value;
+          var item = e.value;
 
           return Expanded(
-            flex: selectedIndex == index ? 3 : 2,
+            flex:selectedIndex == index ? 3 : 2,
             child: GestureDetector(
               onTap: () {
                 selectedIndex = index;
+                widget.onItemSelected(index);
+
                 setState(() {});
               },
               child: NavigationBarItem(
@@ -61,3 +63,4 @@ class _CustomBottomNavigationBarState extends State<CustomBottomNavigationBar> {
     );
   }
 }
+

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 
 import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_item.dart';
 
@@ -11,7 +12,12 @@ class MostPopularFoodList extends StatelessWidget {
           itemCount: 3,
       itemBuilder: (context, index) => Padding(
         padding: const EdgeInsets.only(bottom: 30),
-        child: MostPopularFoodItem(containerHight: 150,),
+        child: GestureDetector(
+          
+          onTap: (){
+            Navigator.pushNamed(context, ProductItemDetailsView.routeName);
+          },
+          child: MostPopularFoodItem(containerHight: 150,)),
       ),
   
     );

@@ -3,7 +3,7 @@ import 'package:otlob/feature/home/presentation/views/widgets/home_view_body.dar
 
 class HomeView extends StatelessWidget {
   const HomeView({super.key});
-  static const routeName = 'Homeview';
+
 
   @override
   Widget build(BuildContext context) {
