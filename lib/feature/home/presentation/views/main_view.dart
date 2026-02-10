@@ -29,9 +29,7 @@ class _MainViewState extends State<MainView> {
           setState(() {});
         },
       ),
-      body: SafeArea(
-        child: IndexedStack(index: currentPageIndex, children: widgets),
-      ),
+      body: IndexedStack(index: currentPageIndex, children: widgets),
     );
   }
 }

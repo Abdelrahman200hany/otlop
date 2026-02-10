@@ -6,7 +6,6 @@ import 'package:otlob/feature/home/presentation/views/search_view.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/advertisement_pageView.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_type-list.dart';
-// import 'package:otlob/feature/home/presentation/views/widgets/custom_bottom_navigation_bar.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/custom_home_app_bar.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_list.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/newest_food_item_list.dart';
@@ -19,9 +18,7 @@ class HomeViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // bottomNavigationBar: CustomBottomNavigationBar(
-      //   onItemSelected: (index) {},
-      // ),
+    
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: kHoriztailPadding),
         child: CustomScrollView(
