@@ -41,7 +41,7 @@ class _OnBoradingViewBodyState extends State<OnBoradingViewBody> {
             SizedBox(height: 50),
             CustomPAgeview(controller: controller),
             SizedBox(height: 16),
-            DoitsList(isActive: currentpage),
+            DoitsList(isActive: currentpage ,itemsListcounter: 2,),
             Spacer(),
 
             NavigationOnBoadingBottom(

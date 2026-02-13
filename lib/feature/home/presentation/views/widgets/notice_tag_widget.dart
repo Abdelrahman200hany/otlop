@@ -26,7 +26,7 @@ class NoticeTag extends StatelessWidget {
           children: [
             FittedBox(
               fit: BoxFit.scaleDown,
-              child: Icon(Icons.shopping_bag_outlined, color:iconColor ,)),
+              child: Icon(icons, color:iconColor ,)),
             SizedBox(width: 2),
             Text(
               title,

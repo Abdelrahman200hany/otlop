@@ -4,7 +4,9 @@ import 'package:otlob/core/widgets/fake_custom_search_bar.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/advertisement_pageView.dart';
+// import 'package:otlob/feature/home/presentation/views/widgets/advertisement_pageView.dart';
+import 'package:otlob/feature/home/presentation/views/widgets/banner_cursuse_slider_list.dart';
+// import 'package:otlob/feature/home/presentation/views/widgets/banner_list.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_type-list.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/custom_home_app_bar.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_list.dart';
@@ -41,7 +43,7 @@ class HomeViewBody extends StatelessWidget {
             SliverToBoxAdapter(
               child: Padding(
                 padding: const EdgeInsets.only(top: 18),
-                child: AdvertisementPageView(),
+                child: BannerCarsuselSliderLsit(),
               ),
             ),
             SliverToBoxAdapter(
