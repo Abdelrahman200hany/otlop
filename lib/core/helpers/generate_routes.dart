@@ -4,6 +4,7 @@ import 'package:otlob/feature/auth/presentaion/views/create_new_password_view.da
 import 'package:otlob/feature/auth/presentaion/views/forget_password_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/otp_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
+import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
 import 'package:otlob/feature/home/presentation/views/main_view.dart';
@@ -51,6 +52,8 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       );
     case ProfileView.routeName:
       return MaterialPageRoute(builder: (context) => const ProfileView());
+    case CartView.routeName:
+      return MaterialPageRoute(builder: (context) => const CartView());
 
     case NotificationView.routeName:
       return MaterialPageRoute(builder: (context) => const NotificationView());

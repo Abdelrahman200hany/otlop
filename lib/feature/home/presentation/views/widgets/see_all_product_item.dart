@@ -12,10 +12,7 @@ class SeeAllProductItem extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(8.0),
-        border: Border.all(
-          color: Colors.grey.shade300,
-          width: 1.0,
-        ),
+        border: Border.all(color: Colors.grey.shade300, width: 1.0),
 
         // color: Colors.green,
       ),
@@ -59,30 +56,97 @@ class SeeAllProductItem extends StatelessWidget {
                   // backgroundColor: Colors.white,
                   child: ResturantLogo(),
                 ),
+                Positioned(
+                  top: 0,
+                  left: 8,
+                  child: Container(
+                    decoration: BoxDecoration(color: AppColor.kPrimaryColor),
+
+                    padding: EdgeInsets.symmetric(horizontal: 2, vertical: 2),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(
+                          '30',
+                          style: AppStyle.styleSRegular13(
+                            context,
+                          ).copyWith(color: Colors.white),
+                        ),
+                        Text(
+                          '%',
+                          style: AppStyle.styleSRegular13(
+                            context,
+                          ).copyWith(color: Colors.white),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
 
           Padding(
-            padding: const EdgeInsets.only(top: 2, bottom: 4, right: 4),
+            padding: const EdgeInsets.only(top: 2, right: 4),
             child: Text(
-              'بيتزا مارجريتا',
+              'بيتزا 88 ',
               style: AppStyle.styleBold16(
+                context,
+              ).copyWith(color: const Color(0xFF949D9E)),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(top: 2, bottom: 2, right: 4),
+            child: Text(
+              'بيتزا مارجريتا و قليل من السلامي المدخن ',
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: AppStyle.styleSRegular16(
                 context,
               ).copyWith(color: Colors.black),
             ),
           ),
           Padding(
-            padding: const EdgeInsets.only(right: 4),
-            child: Text(
-              '200',
-              style: AppStyle.styleSRegular16(
-                context,
-              ).copyWith(color: AppColor.ksecondaryColor),
-            ),
+            padding: const EdgeInsets.only(right: 8),
+            child: DescoundWidget(),
           ),
         ],
       ),
+    );
+  }
+}
+
+class DescoundWidget extends StatelessWidget {
+  const DescoundWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text(
+          '200',
+
+          style: AppStyle.styleBold16(context).copyWith(color: Colors.black),
+        ),
+        Padding(
+          padding: const EdgeInsets.only(top: 20, right: 4),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.start,
+            children: [
+              Text(
+                '200',
+                style: AppStyle.styleSRegular13(
+                  context,
+                ).copyWith(decoration: TextDecoration.lineThrough),
+              ),
+              SizedBox(width: 4),
+              Text('جنيه', style: AppStyle.styleSRegular13(context)),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

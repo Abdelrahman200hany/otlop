@@ -11,10 +11,10 @@ class CounterCustomWidget extends StatelessWidget {
     return GestureDetector(
       onTap:onTap,
       child: Container(
-        height: 36,
-        width: 36,
+        height: 28,
+        width: 28,
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(14),
           color: isIncrement ? AppColor.kPrimaryColordark : Colors.grey.shade300,
         ),
         child: Center(

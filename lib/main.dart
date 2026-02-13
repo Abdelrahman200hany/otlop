@@ -13,7 +13,7 @@ void main() async {
   await Prefs.init();
   runApp(
     DevicePreview(
-      enabled: true,
+      enabled: true ,
       builder: (context) => const Otlop(), // Wrap your app
     ),
   );

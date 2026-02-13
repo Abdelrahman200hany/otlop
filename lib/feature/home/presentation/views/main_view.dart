@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
+import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
+import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/custom_bottom_navigation_bar.dart';
 import 'package:otlob/feature/profile/presentaion/views/profile_view.dart';
@@ -14,12 +15,7 @@ class MainView extends StatefulWidget {
 
 class _MainViewState extends State<MainView> {
   int currentPageIndex = 0;
-  List<Widget> widgets = [
-    HomeView(),
-    SizedBox(),
-    CheckOutView(),
-    ProfileView(),
-  ];
+  List<Widget> widgets = [HomeView(), CatogryView(), CartView(), ProfileView()];
   @override
   Widget build(BuildContext context) {
     return Scaffold(

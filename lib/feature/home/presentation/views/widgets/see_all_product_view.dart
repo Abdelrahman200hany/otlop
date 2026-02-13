@@ -17,7 +17,7 @@ class SeeAllProductView extends StatelessWidget {
             crossAxisCount: 2,
             crossAxisSpacing: 12,
             mainAxisSpacing: 16,
-            childAspectRatio: 1,
+            childAspectRatio: 150/210,
           ),
           itemBuilder: (context, index) => GestureDetector(
             onTap: () {
