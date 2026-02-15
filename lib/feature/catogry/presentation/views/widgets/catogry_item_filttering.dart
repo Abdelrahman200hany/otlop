@@ -1,25 +1,29 @@
-
 import 'package:flutter/material.dart';
+import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
-import 'package:otlob/core/utils/assets.dart';
 
-class ProductItemType extends StatelessWidget {
-  const ProductItemType({super.key});
+class CatogryItemFilttering extends StatelessWidget {
+  const CatogryItemFilttering({super.key});
 
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      width: 90,
+      width: 80,
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
           AspectRatio(
             aspectRatio: 1,
             child: Container(
               decoration: BoxDecoration(
+                color: Colors.grey.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(10),
-                image: DecorationImage(
-                  image: AssetImage(Assets.imagePasta),
-                  fit: BoxFit.fill,
+              ),
+              child: Center(
+                child: Icon(
+                  Icons.fastfood,
+                  color: AppColor.kPrimaryColor,
+                  size: 32,
                 ),
               ),
             ),
@@ -27,7 +31,8 @@ class ProductItemType extends StatelessWidget {
           SizedBox(height: 10),
           FittedBox(
             fit: BoxFit.scaleDown,
-            child: Text('الدجاج المشوي',style: AppStyle.styleSemiBold13(context),)),
+            child: Text('طعام سريع ', style: AppStyle.styleSemiBold13(context)),
+          ),
         ],
       ),
     );

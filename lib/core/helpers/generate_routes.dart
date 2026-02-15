@@ -7,7 +7,7 @@ import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
-import 'package:otlob/feature/home/presentation/views/main_view.dart';
+import 'package:otlob/main_view.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';

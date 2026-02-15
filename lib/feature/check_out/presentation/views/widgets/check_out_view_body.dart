@@ -46,7 +46,7 @@ class _CheckOutViewBodyState extends State<CheckOutViewBody> {
             ),
             Expanded(child: CheckOutPageViewS(controller: controller)),
             CustomTextBottomWithBackground(
-              text: 'التالي',
+              text:'التالي',
               ontap: () {
                 // controller.nextPage(
                 //   duration: Duration(milliseconds: 300),
@@ -55,7 +55,7 @@ class _CheckOutViewBodyState extends State<CheckOutViewBody> {
                 controller.animateToPage(
                   currentPage+1,
                   duration: Duration(milliseconds: 300),
-                  curve: Curves.easeIn,
+                  curve: Curves.fastOutSlowIn,
                 );
               },
             ),

@@ -12,15 +12,15 @@ class FilerCatogry extends StatefulWidget {
 }
 
 class _FilerCatogryState extends State<FilerCatogry> {
-
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Text('منتاجاتنا', style: AppStyle.styleBold16(context).copyWith(
-          color: Colors.black,
-        )),
+        Text(
+          'التصنيف علي حسب ',
+          style: AppStyle.styleBold16(context).copyWith(color: Colors.black),
+        ),
         GestureDetector(
           onTap: widget.onTap,
           child: Container(

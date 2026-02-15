@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/class.dart';
-import 'package:otlob/feature/on_boarding/presentation/views/widgets/doits_list.dart';
 
 class AdvertisementPageView extends StatefulWidget {
   const AdvertisementPageView({super.key});
@@ -29,7 +28,7 @@ class _AdvertisementPageViewState extends State<AdvertisementPageView> {
         AdvertisementExpandablePageView(controller: controller),
         SizedBox(height: 16),
 
-        DoitsList(isActive: currentpagePageIndex),
+        // DoitsList(isActive: currentpagePageIndex),
       ],
     );
   }
