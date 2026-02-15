@@ -5,47 +5,52 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 
 class Headerprofile extends StatelessWidget {
-  const Headerprofile({super.key});
+  const Headerprofile({super.key, this.onTap});
+  final void Function()? onTap;
+  
 
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.start,
       children: [
-        Stack(
-          clipBehavior: Clip.none,
-          alignment: Alignment.bottomCenter,
-          children: [
-            Container(
-              height: 70,
-              width: 70,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: const Color(0xFFF9FAFA),
-                // borderRadius: BorderRadius.circular(24),
-                image: DecorationImage(
-                  image: AssetImage(Assets.imagePazzi),
-                  fit: BoxFit.cover,
-                ),
-              ),
-            ),
-
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: -15,
-
-              child: Container(
-                height: 30,
-                width: 30,
+        GestureDetector(
+          onTap: onTap,
+          child: Stack(
+            clipBehavior: Clip.none,
+            alignment: Alignment.bottomCenter,
+            children: [
+              Container(
+                height: 70,
+                width: 70,
                 decoration: BoxDecoration(
-                  color: Colors.grey.shade200,
                   shape: BoxShape.circle,
+                  color: const Color(0xFFF9FAFA),
+                  // borderRadius: BorderRadius.circular(24),
+                  image: DecorationImage(
+                    image: AssetImage(Assets.imageMyphoto),
+                    fit: BoxFit.cover,
+                  ),
                 ),
-                child: Center(child: SvgPicture.asset(Assets.imageCamera)),
               ),
-            ),
-          ],
+          
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: -15,
+          
+                child: Container(
+                  height: 30,
+                  width: 30,
+                  decoration: BoxDecoration(
+                    color: Colors.grey.shade200,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Center(child: SvgPicture.asset(Assets.imageCamera)),
+                ),
+              ),
+            ],
+          ),
         ),
         SizedBox(width: 10),
         Column(

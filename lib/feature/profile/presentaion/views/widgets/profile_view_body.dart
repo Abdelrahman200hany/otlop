@@ -3,7 +3,10 @@ import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/about_sec_profile_view.dart';
 import 'package:otlob/feature/profile/presentaion/views/widgets/header_profile.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/my_orders_details_sec.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/personal_details_view_sec.dart';
 import 'package:otlob/feature/profile/presentaion/views/widgets/sec_profile_body.dart';
 import 'package:otlob/feature/profile/presentaion/views/widgets/sec_profile_body_with_switch_bottom.dart';
 
@@ -35,10 +38,16 @@ class ProfileViewBody extends StatelessWidget {
               ),
               SizedBox(height: 16),
               CustomProfileSecDetails(
+                onTap: (){
+                  Navigator.pushNamed(context, PersonalDetailsViewSec.routeName);
+                },
                 title: 'الملف الشخصي',
                 image: Assets.imageProfileUser,
               ),
               CustomProfileSecDetails(
+                onTap: (){
+                  Navigator.pushNamed(context, MyOrderProfileViewSec.routeName);
+                },
                 title: 'طلباتي',
                 image: Assets.imageProfileBox,
               ),
@@ -73,6 +82,9 @@ class ProfileViewBody extends StatelessWidget {
                 ),
               ),
               CustomProfileSecDetails(
+                onTap: (){
+                      Navigator.pushNamed(context, AboutProfileSecView.routeName);
+                },
                 image: Assets.imageProfileInfoCircle,
                 title: 'من نحن',
               ),

@@ -5,10 +5,12 @@ class CheckOutShippingViewSection extends StatefulWidget {
   const CheckOutShippingViewSection({super.key});
 
   @override
-  State<CheckOutShippingViewSection> createState() => _CheckOutShippingViewSectionState();
+  State<CheckOutShippingViewSection> createState() =>
+      _CheckOutShippingViewSectionState();
 }
 
-class _CheckOutShippingViewSectionState extends State<CheckOutShippingViewSection> {
+class _CheckOutShippingViewSectionState
+    extends State<CheckOutShippingViewSection> {
   int selectedIndex = -1;
   @override
   Widget build(BuildContext context) {
@@ -35,7 +37,7 @@ class _CheckOutShippingViewSectionState extends State<CheckOutShippingViewSectio
               });
             },
             isSelected: selectedIndex == 1,
-            title: 'الدفع عند الاستلام',
+            title: 'الدفع الان',
             subtile: 'التسليم من مكان الفرع ',
             price: '40',
           ),

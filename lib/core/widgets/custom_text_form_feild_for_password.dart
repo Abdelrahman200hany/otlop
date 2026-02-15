@@ -2,8 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/widgets/custom_text_form_feild.dart';
 
 class CustomTextFormFieldForPasswoed extends StatefulWidget {
-  const CustomTextFormFieldForPasswoed({super.key, this.onSaved});
-  // final String hint;
+  const CustomTextFormFieldForPasswoed({
+    super.key,
+    this.onSaved,
+    this.hint = 'كلمة المرور',
+  });
+  final String hint;
   final void Function(String?)? onSaved;
 
   @override
@@ -18,7 +22,7 @@ class _CustomTextFormFieldForPasswoedState
   @override
   Widget build(BuildContext context) {
     return CustomTextFormFeild(
-      hint: 'كلمة المرور',
+      hint: widget.hint,
       textInputType: TextInputType.visiblePassword,
       isHidden: isHidden,
       onSaved: widget.onSaved,

@@ -4,9 +4,7 @@ import 'package:otlob/feature/home/presentation/views/widgets/product_item_body_
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_picture_des.dart';
 
 class ProductItemDes extends StatelessWidget {
-  const ProductItemDes({
-    super.key,
-  });
+  const ProductItemDes({super.key});
 
   @override
   Widget build(BuildContext context) {

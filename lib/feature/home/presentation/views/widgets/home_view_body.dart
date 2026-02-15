@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/widgets/fake_custom_search_bar.dart';
+import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/banner_cursuse_slider_list.dart';
@@ -136,7 +137,12 @@ class MostPopularResturantList extends StatelessWidget {
         itemCount: 5,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsetsGeometry.only(left: 8),
-          child: MostPopularResturantsItmes(),
+          child: GestureDetector(
+            onTap: () {
+              Navigator.pushNamed(context, ProductItemDetailsView.routeName);
+            },
+            child: MostPopularResturantsItmes(),
+          ),
         ),
       ),
     );

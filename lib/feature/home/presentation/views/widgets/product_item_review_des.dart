@@ -25,9 +25,11 @@ class ProductItemReviewDes extends StatelessWidget {
           onPressed: () {},
           child: Text(
             'مراجعه ',
+
             style: AppStyle.styleSemiBold16(
+              
               context,
-            ).copyWith(color: AppColor.ksecondaryColor),
+            ).copyWith(color: AppColor.ksecondaryColor , ),
           ),
         ),
       ],

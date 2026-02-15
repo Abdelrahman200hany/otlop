@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
+import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/core/widgets/notication_icon_bottom.dart';
 import 'package:otlob/feature/notification/presentation/views/notifiacation_view.dart';
 
@@ -71,7 +71,7 @@ class CustomHomeSliverAppBar extends StatelessWidget {
         padding: const EdgeInsets.only(left: 10),
         child: CircleAvatar(
           radius: 10,
-          backgroundColor: AppColor.ksecondaryColor,
+          backgroundImage: AssetImage(Assets.imageMyphoto),
         ),
       ),
 

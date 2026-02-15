@@ -22,6 +22,10 @@ class Assets {
   /// assets/image/bold/user.svg
   static const String imageBoldUser = "assets/image/bold/user.svg";
 
+  /// Assets for imageBurger
+  /// assets/image/burger.jpg
+  static const String imageBurger = "assets/image/burger.jpg";
+
   /// Assets for imageCamera
   /// assets/image/Camera.svg
   static const String imageCamera = "assets/image/Camera.svg";
@@ -38,6 +42,10 @@ class Assets {
   /// assets/image/filtering.svg
   static const String imageFiltering = "assets/image/filtering.svg";
 
+  /// Assets for imageFish2
+  /// assets/image/fish2.jpeg
+  static const String imageFish2 = "assets/image/fish2.jpeg";
+
   /// Assets for imageLocation
   /// assets/image/location.svg
   static const String imageLocation = "assets/image/location.svg";
@@ -53,6 +61,14 @@ class Assets {
   /// Assets for imageMastercard
   /// assets/image/Mastercard.svg
   static const String imageMastercard = "assets/image/Mastercard.svg";
+
+  /// Assets for imageMeat
+  /// assets/image/meat.jpeg
+  static const String imageMeat = "assets/image/meat.jpeg";
+
+  /// Assets for imageMyphoto
+  /// assets/image/myphoto.jpg
+  static const String imageMyphoto = "assets/image/myphoto.jpg";
 
   /// Assets for imageOnBoarding1
   /// assets/image/onBoarding1.png
@@ -87,8 +103,12 @@ class Assets {
   static const String imageOutlineUser = "assets/image/outline/user.svg";
 
   /// Assets for imagePasta
-  /// assets/image/pasta.png
-  static const String imagePasta = "assets/image/pasta.png";
+  /// assets/image/pasta.avif
+  static const String imagePasta = "assets/image/pasta.avif";
+
+  /// Assets for imagePastared
+  /// assets/image/pastared.jpeg
+  static const String imagePastared = "assets/image/pastared.jpeg";
 
   /// Assets for imagePazzi
   /// assets/image/pazzi.png
@@ -137,6 +157,10 @@ class Assets {
   /// Assets for imageSearchfilter
   /// assets/image/searchfilter.svg
   static const String imageSearchfilter = "assets/image/searchfilter.svg";
+
+  /// Assets for imageSeccessOrderRequest
+  /// assets/image/seccess_order_request.svg
+  static const String imageSeccessOrderRequest = "assets/image/seccess_order_request.svg";
 
   /// Assets for imageSocialIconsGoogle
   /// assets/image/SocialIconsGoogle.svg

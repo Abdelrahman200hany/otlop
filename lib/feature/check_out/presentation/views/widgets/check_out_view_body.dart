@@ -4,6 +4,7 @@ import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
 import 'package:otlob/feature/check_out/presentation/views/widgets/check_out_step_list.dart';
 import 'package:otlob/feature/check_out/presentation/views/widgets/check_out_page_views.dart';
+import 'package:otlob/feature/check_out/presentation/views/widgets/complete_order_seccess_view.dart';
 
 class CheckOutViewBody extends StatefulWidget {
   const CheckOutViewBody({super.key});
@@ -46,14 +47,22 @@ class _CheckOutViewBodyState extends State<CheckOutViewBody> {
             ),
             Expanded(child: CheckOutPageViewS(controller: controller)),
             CustomTextBottomWithBackground(
-              text:'التالي',
+              text: 'التالي',
               ontap: () {
                 // controller.nextPage(
                 //   duration: Duration(milliseconds: 300),
                 //   curve: Curves.easeIn,
                 // );
+
+                if (currentPage == 2) {
+                  Navigator.pushNamedAndRemoveUntil(
+                    context,
+                    CheckOutOrderSeccessView.routeName,
+                    (route) => false,
+                  );
+                }
                 controller.animateToPage(
-                  currentPage+1,
+                  currentPage + 1,
                   duration: Duration(milliseconds: 300),
                   curve: Curves.fastOutSlowIn,
                 );

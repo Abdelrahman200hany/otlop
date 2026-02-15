@@ -7,6 +7,10 @@ import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
+import 'package:otlob/feature/check_out/presentation/views/widgets/complete_order_seccess_view.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/about_sec_profile_view.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/my_orders_details_sec.dart';
+import 'package:otlob/feature/profile/presentaion/views/widgets/personal_details_view_sec.dart';
 import 'package:otlob/main_view.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/search_view.dart';
@@ -54,6 +58,15 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       return MaterialPageRoute(builder: (context) => const ProfileView());
     case CartView.routeName:
       return MaterialPageRoute(builder: (context) => const CartView());
+       case PersonalDetailsViewSec.routeName:
+      return MaterialPageRoute(builder: (context) => const PersonalDetailsViewSec());
+       case MyOrderProfileViewSec.routeName:
+      return MaterialPageRoute(builder: (context) => const MyOrderProfileViewSec());
+       case AboutProfileSecView.routeName:
+      return MaterialPageRoute(builder: (context) => const AboutProfileSecView());
+         case CheckOutOrderSeccessView.routeName:
+      return MaterialPageRoute(builder: (context) => const CheckOutOrderSeccessView());
+
 
     case NotificationView.routeName:
       return MaterialPageRoute(builder: (context) => const NotificationView());
