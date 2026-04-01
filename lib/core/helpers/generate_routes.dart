@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/create_new_password_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/forget_password_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/otp_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/sign_in_view.dart';
 import 'package:otlob/feature/auth/presentaion/views/sign_up_view.dart';
 import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
@@ -26,8 +26,8 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       return MaterialPageRoute(builder: (context) => const SplashView());
     case OnBoardingView.routeNAme:
       return MaterialPageRoute(builder: (context) => const OnBoardingView());
-    case AuthView.routeName:
-      return MaterialPageRoute(builder: (context) => const AuthView());
+    case SignInView.routeName:
+      return MaterialPageRoute(builder: (context) => const SignInView());
     case SignUPView.routeName:
       return MaterialPageRoute(builder: (context) => const SignUPView());
     case ForgetPassWordView.routeName:

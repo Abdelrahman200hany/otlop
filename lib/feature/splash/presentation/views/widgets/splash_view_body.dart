@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/assets.dart';
-import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/sign_in_view.dart';
 import 'package:otlob/feature/on_boarding/presentation/views/on_boarding_view.dart';
 
 class SplashViewBody extends StatefulWidget {
@@ -42,7 +42,7 @@ class _SplashViewBodyState extends State<SplashViewBody> {
         kOnBoadrdingViewSeen,
       ); //get from shared pref
       if (isOnBoardingSeen) {
-        Navigator.pushReplacementNamed(context, AuthView.routeName);
+        Navigator.pushReplacementNamed(context, SignInView.routeName);
         return;
       } else {
         Navigator.pushReplacementNamed(context, OnBoardingView.routeNAme);

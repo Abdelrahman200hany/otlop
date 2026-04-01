@@ -14,12 +14,12 @@ class OnBoradingViewBody extends StatefulWidget {
 class _OnBoradingViewBodyState extends State<OnBoradingViewBody> {
   @override
   void initState() {
+    super.initState();
     controller = PageController();
     controller.addListener(() {
       currentpage = controller.page!.round();
       setState(() {});
     });
-    super.initState();
   }
 
   @override
@@ -39,9 +39,9 @@ class _OnBoradingViewBodyState extends State<OnBoradingViewBody> {
         child: Column(
           children: [
             SizedBox(height: 50),
-            CustomPAgeview(controller: controller),
+            CustomPageView(controller: controller),
             SizedBox(height: 16),
-            DoitsList(isActive: currentpage ,itemsListcounter: 2,),
+            DoitsList(isActive: currentpage, itemsListcounter: 2),
             Spacer(),
 
             NavigationOnBoadingBottom(

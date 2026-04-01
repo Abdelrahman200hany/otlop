@@ -4,7 +4,7 @@ import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
-import 'package:otlob/feature/auth/presentaion/views/auth_view.dart';
+import 'package:otlob/feature/auth/presentaion/views/sign_in_view.dart';
 
 class NavigationOnBoadingBottom extends StatelessWidget {
   const NavigationOnBoadingBottom({
@@ -24,7 +24,7 @@ class NavigationOnBoadingBottom extends StatelessWidget {
           onPressed: () {
             Prefs.setBool(kOnBoadrdingViewSeen,true);
     
-            Navigator.pushReplacementNamed(context, AuthView.routeName);
+            Navigator.pushReplacementNamed(context, SignInView.routeName);
           },
           child: Text(
             'تخط',

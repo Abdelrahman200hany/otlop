@@ -3,15 +3,15 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/feature/on_boarding/data/models/onboadring_text_item_model.dart';
 
-class CustomPAgeview extends StatefulWidget {
-  const CustomPAgeview({super.key, required this.controller});
+class CustomPageView extends StatefulWidget {
+  const CustomPageView({super.key, required this.controller});
   final PageController controller;
 
   @override
-  State<CustomPAgeview> createState() => _CustomPAgeviewState();
+  State<CustomPageView> createState() => _CustomPageViewState();
 }
 
-class _CustomPAgeviewState extends State<CustomPAgeview> {
+class _CustomPageViewState extends State<CustomPageView> {
   final List<OnboadringTextItemModel> items = const [
     OnboadringTextItemModel(
       title: 'ابحث عن الطعام الذي تحبه',
