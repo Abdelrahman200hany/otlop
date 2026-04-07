@@ -7,44 +7,37 @@ class CustomTextFormFeild extends StatelessWidget {
     required this.hint,
     this.suffixIcon,
     required this.textInputType,
-    this.isHidden = false, this.onSaved,
+    this.isHidden = false,
+    this.onSaved,
+    this.validator,
   });
+  final String? Function(String?)? validator;
 
   final String hint;
   final IconButton? suffixIcon;
   final TextInputType textInputType;
   final bool isHidden;
 
-final void Function(String?)? onSaved;
+  final void Function(String?)? onSaved;
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 54,
-      width: double.infinity,
-      child: TextFormField(
-        validator: (value) {
-          if (value == null || value.isEmpty) {
-            return 'هذا الحقل مطلوب';
-          } else {
-            return null;
-          }
-        },
-        onSaved:onSaved ,
-        obscureText: isHidden,
-        keyboardType: textInputType,
-        decoration: InputDecoration(
-          fillColor: const Color(0xffF9FAFA),
+    return TextFormField(
+      validator: validator,
+      onSaved: onSaved,
+      obscureText: isHidden,
+      keyboardType: textInputType,
+      decoration: InputDecoration(
+        fillColor: const Color(0xffF9FAFA),
 
-          filled: true,
-          hintText: hint,
-          hintStyle: AppStyle.styleBold13(context),
-          suffixIcon: suffixIcon,
+        filled: true,
+        hintText: hint,
+        hintStyle: AppStyle.styleBold13(context),
+        suffixIcon: suffixIcon,
 
-          border: buildBoreder(),
+        border: buildBoreder(),
 
-          enabledBorder: buildBoreder(),
-          focusedBorder: buildBoreder(),
-        ),
+        enabledBorder: buildBoreder(),
+        focusedBorder: buildBoreder(),
       ),
     );
   }

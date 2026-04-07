@@ -20,14 +20,16 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
       padding: const EdgeInsets.symmetric(horizontal: 10),
       child: AppBar(
         backgroundColor: Colors.transparent,
-        leading: wantedIconBack
-            ? IconButton(
-                icon: Icon(Icons.arrow_back_ios),
-                onPressed: () {
-                  Navigator.pop(context);
-                },
-              )
-            : SizedBox(),
+        leading: Visibility(
+          visible: wantedIconBack,
+          child: IconButton(
+            icon: Icon(Icons.arrow_back_ios),
+            onPressed: () {
+              Navigator.pop(context);
+            },
+          ),
+        ),
+
         title: Text(
           title,
           style: AppStyle.styleBold19(
@@ -38,13 +40,14 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
         forceMaterialTransparency: true,
 
         actions: [
-          wantedNotacationBottomIcon
-              ? NoticationIconBottom(
-                  onPressed: () {
-                    Navigator.pushNamed(context, NotificationView.routeName);
-                  },
-                )
-              : SizedBox(),
+          Visibility(
+            visible: wantedNotacationBottomIcon,
+            child: NoticationIconBottom(
+              onPressed: () {
+                Navigator.pushNamed(context, NotificationView.routeName);
+              },
+            ),
+          ),
         ],
       ),
     );

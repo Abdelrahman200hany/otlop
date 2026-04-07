@@ -6,9 +6,11 @@ class CustomTextFormFieldForPasswoed extends StatefulWidget {
     super.key,
     this.onSaved,
     this.hint = 'كلمة المرور',
+    this.validator,
   });
   final String hint;
   final void Function(String?)? onSaved;
+  final String? Function(String?)? validator;
 
   @override
   State<CustomTextFormFieldForPasswoed> createState() =>
@@ -22,6 +24,7 @@ class _CustomTextFormFieldForPasswoedState
   @override
   Widget build(BuildContext context) {
     return CustomTextFormFeild(
+      validator: widget.validator,
       hint: widget.hint,
       textInputType: TextInputType.visiblePassword,
       isHidden: isHidden,

@@ -2,21 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 class CustomOptTextFormField extends StatelessWidget {
-  const CustomOptTextFormField({super.key, this.onSaved});
+  const CustomOptTextFormField({super.key, this.onSaved, this.validator});
   final void Function(String?)? onSaved;
+  final String? Function(String?)? validator;
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 64,
-      width: 64,
+      height: 48,
+      width: 48,
       child: TextFormField(
-        validator: (value) {
-          if (value == null || value.isEmpty) {
-            return 'هذا الحقل مطلوب';
-          } else {
-            return null;
-          }
-        },
+        validator: validator,
         onSaved: onSaved,
         onChanged: (value) {
           if (value.length == 1) {
