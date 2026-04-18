@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/see_all_product_item.dart';
+import 'package:otlob/feature/home/presentation/views/widgets/product_item_shape_one.dart';
 
 class SeeAllProductsList extends StatelessWidget {
   const SeeAllProductsList({super.key});
@@ -8,7 +8,6 @@ class SeeAllProductsList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SliverGrid.builder(
-      
       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisCount: 2,
         crossAxisSpacing: 12,
@@ -19,7 +18,7 @@ class SeeAllProductsList extends StatelessWidget {
         onTap: () {
           Navigator.pushNamed(context, ProductItemDetailsView.routeName);
         },
-        child: SeeAllProductItem(),
+        child: ProductItemShapeOneGrid(),
       ),
       itemCount: 10,
     );

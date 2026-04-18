@@ -31,8 +31,6 @@ class CreateNewPasswordViewBody extends StatelessWidget {
               Align(
                 alignment: Alignment.centerRight,
                 child: Text(
-                
-                  
                   'قم بإنشاء كلمة مرور جديدة لتسجيل الدخول',
                   textAlign: TextAlign.start,
                   style: AppStyle.styleSemiBold16(
@@ -41,14 +39,13 @@ class CreateNewPasswordViewBody extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 16),
-          CustomTextFormFieldForPasswoed(),
-              
-                   SizedBox(height: 16),
-                       CustomTextFormFieldForPasswoed(),
+              CustomTextFormFieldForPasswoed(),
 
-            
-                  SizedBox(height: 24),
-                CustomTextBottomWithBackground(text: 'إنشاء كلمة مرور جديدة'),
+              SizedBox(height: 16),
+              CustomTextFormFieldForPasswoed(),
+
+              SizedBox(height: 24),
+              CustomTextBottomWithBackground(text: 'إنشاء كلمة مرور جديدة'),
             ],
           ),
         ),

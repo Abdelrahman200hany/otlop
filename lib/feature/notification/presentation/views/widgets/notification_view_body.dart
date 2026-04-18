@@ -18,8 +18,8 @@ class NotificationViewBody extends StatelessWidget {
             HeadLineMessageList(headLineText: 'الإشعارات الجديدة'),
 
             NewestNotificationList(),
-             HeadLineMessageList(headLineText: 'الإشعارات القديمة'),
-             LastNotificationList(),
+            HeadLineMessageList(headLineText: 'الإشعارات القديمة'),
+            LastNotificationList(),
           ],
         ),
       ),

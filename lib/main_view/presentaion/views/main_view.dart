@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/custom_bottom_navigation_bar.dart';
+import 'package:otlob/feature/main_view/presentaion/views/widgets/custom_bottom_navigation_bar.dart';
 import 'package:otlob/feature/profile/presentaion/views/profile_view.dart';
 
 class MainView extends StatefulWidget {

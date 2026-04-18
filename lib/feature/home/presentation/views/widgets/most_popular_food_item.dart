@@ -3,8 +3,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
 
-class MostPopularFoodItem extends StatelessWidget {
-  const MostPopularFoodItem({
+class ProdcutItemShapeTwo extends StatelessWidget {
+  const ProdcutItemShapeTwo({
     super.key,
     required this.containerHight,
     this.containerWidth = double.infinity,

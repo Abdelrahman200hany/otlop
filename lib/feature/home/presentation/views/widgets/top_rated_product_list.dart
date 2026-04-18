@@ -1,22 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/newest_food_item.dart';
 
-class NewestFoodItemList extends StatelessWidget {
-  const NewestFoodItemList({super.key});
+import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_item.dart';
+
+class TopRatedProductList extends StatelessWidget {
+  const TopRatedProductList({super.key});
 
   @override
   Widget build(BuildContext context) {
     return SliverList.builder(
       itemCount: 3,
-
       itemBuilder: (context, index) => Padding(
-        padding: const EdgeInsets.only(bottom: 12),
+        padding: const EdgeInsets.only(bottom: 30),
         child: GestureDetector(
-          onTap: (){
+          onTap: () {
             Navigator.pushNamed(context, ProductItemDetailsView.routeName);
           },
-          child: NewestFoodItem()),
+          child: ProdcutItemShapeTwo(containerHight: 150),
+        ),
       ),
     );
   }

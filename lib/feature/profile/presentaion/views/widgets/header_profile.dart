@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:otlob/core/utils/app_style.dart';
@@ -7,7 +6,6 @@ import 'package:otlob/core/utils/assets.dart';
 class Headerprofile extends StatelessWidget {
   const Headerprofile({super.key, this.onTap});
   final void Function()? onTap;
-  
 
   @override
   Widget build(BuildContext context) {
@@ -33,12 +31,12 @@ class Headerprofile extends StatelessWidget {
                   ),
                 ),
               ),
-          
+
               Positioned(
                 left: 0,
                 right: 0,
                 bottom: -15,
-          
+
                 child: Container(
                   height: 30,
                   width: 30,

@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
@@ -22,8 +21,8 @@ class NavigationOnBoadingBottom extends StatelessWidget {
       children: [
         TextButton(
           onPressed: () {
-            Prefs.setBool(kOnBoadrdingViewSeen,true);
-    
+            Prefs.setBool(kOnBoadrdingViewSeen, true);
+
             Navigator.pushReplacementNamed(context, SignInView.routeName);
           },
           child: Text(

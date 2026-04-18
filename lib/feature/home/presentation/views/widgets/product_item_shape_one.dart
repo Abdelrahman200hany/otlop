@@ -5,13 +5,12 @@ import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/custom_descount_text.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/restorant_logo.dart';
 
-class SeeAllProductItem extends StatelessWidget {
-  const SeeAllProductItem({super.key});
+class ProductItemShapeOneGrid extends StatelessWidget {
+  const ProductItemShapeOneGrid({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Container(
-   
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(8.0),
         border: Border.all(color: Colors.grey.shade300, width: 1.0),
@@ -118,26 +117,18 @@ class SeeAllProductItem extends StatelessWidget {
   }
 }
 
-
-
-
-
-
-class MostPopularResturantsItmes extends StatelessWidget {
-  const MostPopularResturantsItmes({super.key});
+class ProductItemShapeOneList extends StatelessWidget {
+  const ProductItemShapeOneList({super.key});
 
   @override
   Widget build(BuildContext context) {
     return AspectRatio(
-      aspectRatio: 150/230,
+      aspectRatio: 150 / 230,
       child: Container(
-       
-      
-         
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(8.0),
           border: Border.all(color: Colors.grey.shade300, width: 1.0),
-      
+
           // color: Colors.green,
         ),
         child: Column(
@@ -176,7 +167,7 @@ class MostPopularResturantsItmes extends StatelessWidget {
                   ),
                   Positioned(
                     top: -16,
-        
+
                     // backgroundColor: Colors.white,
                     child: ResturantLogo(),
                   ),
@@ -185,7 +176,7 @@ class MostPopularResturantsItmes extends StatelessWidget {
                     left: 8,
                     child: Container(
                       decoration: BoxDecoration(color: AppColor.kPrimaryColor),
-        
+
                       padding: EdgeInsets.symmetric(horizontal: 2, vertical: 2),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
@@ -209,7 +200,7 @@ class MostPopularResturantsItmes extends StatelessWidget {
                 ],
               ),
             ),
-        
+
             Padding(
               padding: const EdgeInsets.only(top: 2, right: 4),
               child: Text(

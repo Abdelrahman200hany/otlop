@@ -3,7 +3,7 @@ import 'package:otlob/feature/cart/presentation/views/widgets/cart_view_body.dar
 
 class CartView extends StatelessWidget {
   const CartView({super.key});
-  static const routeName='CartView';
+  static const routeName = 'CartView';
 
   @override
   Widget build(BuildContext context) {

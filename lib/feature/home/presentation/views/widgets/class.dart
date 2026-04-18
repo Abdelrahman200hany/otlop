@@ -11,7 +11,7 @@ class AdvertisementExpandablePageView extends StatelessWidget {
     return ExpandablePageView.builder(
       scrollDirection: Axis.horizontal,
       itemCount: 2,
-      controller:controller ,
+      controller: controller,
 
       itemBuilder: (context, index) {
         return Padding(

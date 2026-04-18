@@ -4,7 +4,7 @@ import 'package:otlob/core/utils/assets.dart';
 
 class NoticationIconBottom extends StatelessWidget {
   const NoticationIconBottom({super.key, this.onPressed});
-  
+
   final void Function()? onPressed;
 
   @override

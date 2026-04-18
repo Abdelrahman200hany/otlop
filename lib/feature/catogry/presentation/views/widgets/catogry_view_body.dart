@@ -40,13 +40,12 @@ class CatogryViewBody extends StatelessWidget {
                       ),
                       builder: (context) => BuildModelBottomSheet(),
                     );
-              
                   },
                 ),
               ),
             ),
 
-               SeeAllProductsList(), 
+            SeeAllProductsList(),
           ],
         ),
       ),

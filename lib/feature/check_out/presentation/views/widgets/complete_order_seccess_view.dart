@@ -6,7 +6,7 @@ import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/core/widgets/custom_text_bottom.dart';
 import 'package:otlob/core/widgets/custom_text_bottom_with_background.dart';
-import 'package:otlob/main_view.dart';
+import 'package:otlob/feature/main_view/presentaion/views/main_view.dart';
 
 class CheckOutOrderSeccessView extends StatelessWidget {
   const CheckOutOrderSeccessView({super.key});

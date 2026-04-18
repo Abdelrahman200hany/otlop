@@ -24,6 +24,7 @@ class DoitsList extends StatelessWidget {
     );
   }
 }
+
 //  [
 //         DoitsItem(isActive: isActive==0? true:false),
 //         SizedBox(width: 8),

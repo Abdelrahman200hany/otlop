@@ -3,13 +3,9 @@ import 'package:otlob/feature/notification/presentation/views/widgets/notificati
 
 class NotificationView extends StatelessWidget {
   const NotificationView({super.key});
-static const String routeName = 'notifacation_view';
+  static const String routeName = 'notifacation_view';
   @override
   Widget build(BuildContext context) {
-    return const NotificationViewBody(
-
-      
-    );
+    return const NotificationViewBody();
   }
 }
-

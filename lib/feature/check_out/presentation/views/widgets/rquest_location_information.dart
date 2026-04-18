@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:otlob/core/utils/app_style.dart';
@@ -14,21 +13,25 @@ class RequestlocationInforamtion extends StatelessWidget {
       title: 'عنوان الفرع ',
       child: Row(
         mainAxisAlignment: MainAxisAlignment.start,
-        
-        children: [
 
+        children: [
           SizedBox(
             height: 24,
             width: 24,
-            child: Center(child: SvgPicture.asset(Assets.imageLocation,fit: BoxFit.scaleDown,))),
-            SizedBox(width: 8,),
-            Text
-            (
-              '123 شارع النصر، مدينة نصر، القاهرة',
-              style: AppStyle.styleSRegular13(context),
+            child: Center(
+              child: SvgPicture.asset(
+                Assets.imageLocation,
+                fit: BoxFit.scaleDown,
+              ),
             ),
-        
-      ]),
+          ),
+          SizedBox(width: 8),
+          Text(
+            '123 شارع النصر، مدينة نصر، القاهرة',
+            style: AppStyle.styleSRegular13(context),
+          ),
+        ],
+      ),
     );
   }
 }

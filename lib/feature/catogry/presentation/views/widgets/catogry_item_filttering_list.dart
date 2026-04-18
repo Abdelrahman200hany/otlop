@@ -15,8 +15,10 @@ class CatogryItemFiltteringList extends StatelessWidget {
         scrollDirection: Axis.horizontal,
         itemCount: 6,
 
-        itemBuilder: (context, index) =>
-            Padding(padding: EdgeInsets.only(left: 10), child: CatogryItemFilttering()),
+        itemBuilder: (context, index) => Padding(
+          padding: EdgeInsets.only(left: 10),
+          child: CatogryItemFilttering(),
+        ),
       ),
     );
   }

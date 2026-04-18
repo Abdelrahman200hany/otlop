@@ -1,11 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/assets.dart';
 
 class ResturantLogo extends StatelessWidget {
-  const ResturantLogo({
-    super.key,
-  });
+  const ResturantLogo({super.key});
 
   @override
   Widget build(BuildContext context) {

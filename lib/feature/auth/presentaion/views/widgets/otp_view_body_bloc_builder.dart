@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:otlob/core/helpers/build_snack_bar.dart';
@@ -6,9 +5,7 @@ import 'package:otlob/feature/auth/presentaion/manager/cubits/validate_email/val
 import 'package:otlob/feature/auth/presentaion/views/widgets/otp_view_body.dart';
 
 class OtpViewBodyBlocBuilder extends StatelessWidget {
-  const OtpViewBodyBlocBuilder({
-    super.key,
-  });
+  const OtpViewBodyBlocBuilder({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -25,8 +22,8 @@ class OtpViewBodyBlocBuilder extends StatelessWidget {
         }
       },
       builder: (context, state) {
-        return  OtpViewBody(
-          isLoading:  state is ValidateEmailLoading ? true:false,
+        return OtpViewBody(
+          isLoading: state is ValidateEmailLoading ? true : false,
         );
       },
     );

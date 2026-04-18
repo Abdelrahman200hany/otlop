@@ -30,7 +30,8 @@ class _SplashViewBodyState extends State<SplashViewBody> {
           child: SizedBox(
             height: 300,
             width: 300,
-            child: Image.asset(Assets.imageLogo2, fit: BoxFit.scaleDown)),
+            child: Image.asset(Assets.imageLogo2, fit: BoxFit.scaleDown),
+          ),
         ),
       ),
     );

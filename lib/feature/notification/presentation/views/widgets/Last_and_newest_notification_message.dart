@@ -21,7 +21,7 @@ class LastNotificationList extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-  return SliverList.builder(
+    return SliverList.builder(
       itemCount: 5,
       itemBuilder: (context, index) => Padding(
         padding: const EdgeInsets.only(bottom: 6),

@@ -60,8 +60,7 @@ class ProductItemPicDes extends StatelessWidget {
           ),
         ),
         Positioned(
-
-            right: 8,
+          right: 8,
           top: 40,
           child: Container(
             width: 46,

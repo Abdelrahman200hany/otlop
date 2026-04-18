@@ -7,7 +7,6 @@ class CheckOutPageViewS extends StatelessWidget {
   const CheckOutPageViewS({super.key, required this.controller});
   final PageController controller;
 
-
   @override
   Widget build(BuildContext context) {
     return PageView.builder(
@@ -21,6 +20,10 @@ class CheckOutPageViewS extends StatelessWidget {
   }
 
   List<Widget> getPages() {
-    return [CheckOutShippingViewSection(), PaymentSectionView() ,CompleteOrderRequestSection()];
+    return [
+      CheckOutShippingViewSection(),
+      PaymentSectionView(),
+      CompleteOrderRequestSection(),
+    ];
   }
 }

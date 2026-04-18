@@ -1,12 +1,9 @@
-
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/feature/check_out/presentation/views/widgets/complete_order_request_item.dart';
 
 class RequsetTotalPriceInforamtion extends StatelessWidget {
-  const RequsetTotalPriceInforamtion({
-    super.key,
-  });
+  const RequsetTotalPriceInforamtion({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +11,7 @@ class RequsetTotalPriceInforamtion extends StatelessWidget {
       title: 'ملخص الطلب :',
       child: Column(
         mainAxisAlignment: MainAxisAlignment.start,
-    
+
         children: [
           Row(
             children: [
@@ -37,7 +34,7 @@ class RequsetTotalPriceInforamtion extends StatelessWidget {
           SizedBox(height: 10),
           Divider(thickness: 1, color: Colors.grey.shade300),
           SizedBox(height: 10),
-    
+
           Row(
             children: [
               Text(

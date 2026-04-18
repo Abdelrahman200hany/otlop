@@ -42,13 +42,13 @@ class ProductItemBodyExtraDataDes extends StatelessWidget {
               title,
               style: AppStyle.styleSRegular16(
                 context,
-              ).copyWith(color: Colors.black ),
+              ).copyWith(color: Colors.black),
             ),
             subtitle: Text(
               subTitle,
               style: AppStyle.styleSemiBold16(
                 context,
-              ).copyWith(color:const Color(0xFF949D9E)),
+              ).copyWith(color: const Color(0xFF949D9E)),
             ),
             trailing: Visibility(
               visible: wantedArrow,

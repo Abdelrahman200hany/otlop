@@ -1,12 +1,18 @@
-
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
 
 class NoticeTag extends StatelessWidget {
-  const NoticeTag({super.key, required this.icons, required this.title, required this.backGroundcolor, required this.titleColor, required this.iconColor});
+  const NoticeTag({
+    super.key,
+    required this.icons,
+    required this.title,
+    required this.backGroundcolor,
+    required this.titleColor,
+    required this.iconColor,
+  });
   final IconData icons;
-  final Color backGroundcolor ,titleColor,iconColor;
+  final Color backGroundcolor, titleColor, iconColor;
   final String title;
 
   @override
@@ -16,7 +22,10 @@ class NoticeTag extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(16),
         color: backGroundcolor,
-        border: Border.all(color :AppColor.kPrimaryColor.withValues(alpha: 0.9),width: 1),
+        border: Border.all(
+          color: AppColor.kPrimaryColor.withValues(alpha: 0.9),
+          width: 1,
+        ),
       ),
       child: Center(
         child: Row(
@@ -26,13 +35,14 @@ class NoticeTag extends StatelessWidget {
           children: [
             FittedBox(
               fit: BoxFit.scaleDown,
-              child: Icon(icons, color:iconColor ,)),
+              child: Icon(icons, color: iconColor),
+            ),
             SizedBox(width: 2),
             Text(
               title,
               style: AppStyle.styleSRegular13(
                 context,
-              ).copyWith(color:titleColor),
+              ).copyWith(color: titleColor),
             ),
           ],
         ),

@@ -3,7 +3,7 @@ import 'package:otlob/feature/auth/presentaion/views/widgets/forget_password_vie
 
 class ForgetPassWordView extends StatelessWidget {
   const ForgetPassWordView({super.key});
-  static const routeName='ForgetPassWordView';
+  static const routeName = 'ForgetPassWordView';
 
   @override
   Widget build(BuildContext context) {

@@ -1,28 +1,29 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_item.dart';
+import 'package:otlob/feature/home/presentation/views/widgets/product_item_shape_one.dart';
 
-class TheMostPopularItemPlate extends StatelessWidget {
-  const TheMostPopularItemPlate({super.key});
+class OfforProdcutslist extends StatelessWidget {
+  const OfforProdcutslist({super.key});
 
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 185,
-      
+      height: 230,
       child: ListView.builder(
-      physics: BouncingScrollPhysics(),
         scrollDirection: Axis.horizontal,
-        itemCount: 8,
+
+        itemCount: 5,
         itemBuilder: (context, index) => Padding(
-          padding: EdgeInsets.only(left: 12),
+          padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(
-            onTap: (){
+            onTap: () {
               Navigator.pushNamed(context, ProductItemDetailsView.routeName);
             },
-            child: MostPopularFoodItem(containerHight: 90,containerWidth:170 )),
+            child: ProductItemShapeOneList(),
+          ),
         ),
       ),
     );
   }
 }
+

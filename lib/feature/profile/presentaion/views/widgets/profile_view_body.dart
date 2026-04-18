@@ -38,14 +38,17 @@ class ProfileViewBody extends StatelessWidget {
               ),
               SizedBox(height: 16),
               CustomProfileSecDetails(
-                onTap: (){
-                  Navigator.pushNamed(context, PersonalDetailsViewSec.routeName);
+                onTap: () {
+                  Navigator.pushNamed(
+                    context,
+                    PersonalDetailsViewSec.routeName,
+                  );
                 },
                 title: 'الملف الشخصي',
                 image: Assets.imageProfileUser,
               ),
               CustomProfileSecDetails(
-                onTap: (){
+                onTap: () {
                   Navigator.pushNamed(context, MyOrderProfileViewSec.routeName);
                 },
                 title: 'طلباتي',
@@ -82,13 +85,13 @@ class ProfileViewBody extends StatelessWidget {
                 ),
               ),
               CustomProfileSecDetails(
-                onTap: (){
-                      Navigator.pushNamed(context, AboutProfileSecView.routeName);
+                onTap: () {
+                  Navigator.pushNamed(context, AboutProfileSecView.routeName);
                 },
                 image: Assets.imageProfileInfoCircle,
                 title: 'من نحن',
               ),
-             
+
               CustomProfileSecDetails(
                 image: Assets.imageOutlineExit,
                 title: 'تسجيل الخروج ',

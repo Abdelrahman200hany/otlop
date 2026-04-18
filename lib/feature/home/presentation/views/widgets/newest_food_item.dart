@@ -3,8 +3,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
 
-class NewestFoodItem extends StatelessWidget {
-  const NewestFoodItem({super.key});
+class ProdcutItemShapethree extends StatelessWidget {
+  const ProdcutItemShapethree({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -60,5 +60,3 @@ class NewestFoodItem extends StatelessWidget {
     );
   }
 }
-
-

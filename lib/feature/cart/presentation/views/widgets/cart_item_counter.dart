@@ -6,12 +6,10 @@ class CartItemCounter extends StatefulWidget {
   const CartItemCounter({super.key});
 
   @override
-  State<CartItemCounter> createState() =>
-      _CartItemCounterState();
+  State<CartItemCounter> createState() => _CartItemCounterState();
 }
 
-class _CartItemCounterState
-    extends State<CartItemCounter> {
+class _CartItemCounterState extends State<CartItemCounter> {
   int counter = 0;
 
   @override

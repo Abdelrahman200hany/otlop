@@ -42,10 +42,7 @@ class CartItem extends StatelessWidget {
           trailing: CartItemCounter(),
         ),
 
-        Divider(
-        color: Colors.grey,
-        height: 10,
-        ),
+        Divider(color: Colors.grey, height: 10),
       ],
     );
   }

@@ -13,7 +13,7 @@ class SignUPView extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (context) => SignUpCubit(getIt.get<AuthRepo>()),
-      child:const SignUpViewBodyBuilder(),
+      child: const SignUpViewBodyBuilder(),
     );
   }
 }

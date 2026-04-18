@@ -32,7 +32,7 @@ class _BannerCarsuselSliderLsitState extends State<BannerCarsuselSliderLsit> {
         ),
 
         SizedBox(height: 10),
-        DoitsList(isActive: currentIndex ,itemsListcounter: 3,),
+        DoitsList(isActive: currentIndex, itemsListcounter: 3),
       ],
     );
   }

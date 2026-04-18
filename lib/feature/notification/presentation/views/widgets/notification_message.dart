@@ -48,7 +48,8 @@ class NotificationMessage extends StatelessWidget {
                     ).copyWith(color: Colors.red, fontWeight: FontWeight.bold),
                   ),
                   TextSpan(
-                    text: '  ولا تنسي العروض الحصريه علي اسعار الفواكه بمناسبه العيد',
+                    text:
+                        '  ولا تنسي العروض الحصريه علي اسعار الفواكه بمناسبه العيد',
                     style: AppStyle.styleSemiBold13(
                       context,
                     ).copyWith(color: Colors.black),

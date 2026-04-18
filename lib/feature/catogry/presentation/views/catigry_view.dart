@@ -7,6 +7,6 @@ class CatogryView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const CatogryViewBody() ;
+    return const CatogryViewBody();
   }
 }

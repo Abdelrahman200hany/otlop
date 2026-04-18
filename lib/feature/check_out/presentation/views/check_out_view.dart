@@ -10,5 +10,3 @@ class CheckOutView extends StatelessWidget {
     return const CheckOutViewBody();
   }
 }
-
-

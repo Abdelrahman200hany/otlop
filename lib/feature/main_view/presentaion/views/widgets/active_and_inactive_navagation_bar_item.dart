@@ -8,7 +8,10 @@ class InActiveNavigationBarItem extends StatelessWidget {
   final String inActiveIcon;
   @override
   Widget build(BuildContext context) {
-    return SvgPicture.asset(inActiveIcon);
+    return Container(
+      color: Colors.transparent,
+      child: Center(child: SvgPicture.asset(inActiveIcon)),
+    );
   }
 }
 
@@ -24,8 +27,6 @@ class ActiveNavigationBarItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Center(
       child: Container(
-        
-      
         decoration: BoxDecoration(
           color: const Color(0xFFeeeeee).withValues(alpha: 0.3),
           borderRadius: BorderRadius.circular(22),
@@ -42,10 +43,10 @@ class ActiveNavigationBarItem extends StatelessWidget {
               ),
               child: Center(child: SvgPicture.asset(activeIcon)),
             ),
-      
+
             SizedBox(width: 4),
             Text(name, style: AppStyle.styleSemiBold11(context)),
-            
+
             SizedBox(width: 8),
           ],
         ),
