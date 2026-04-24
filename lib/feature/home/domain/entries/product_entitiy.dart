@@ -5,11 +5,13 @@ class ProductEntitiy {
       foodDescretion,
       resturantphoneNumber,
       resturantLocation,
-      resturantUrlLocation;
+      resturantUrlLocation,
+      resturantName;
 
-  final num? foodprice, foodRating;
+  final num? foodprice, foodRating, oldPrice;
 
   ProductEntitiy({
+    this.resturantName,
     this.foodImage,
     this.resturantLoge,
     this.foodTitle,
@@ -17,6 +19,7 @@ class ProductEntitiy {
     this.resturantphoneNumber,
     this.resturantLocation,
     this.resturantUrlLocation,
+    this.oldPrice,
     this.foodprice,
     this.foodRating,
   });

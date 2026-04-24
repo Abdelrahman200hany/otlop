@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class ApiServices {
   final Dio _dio;
   // Replace with your API base URL
-  final String _baseUrl = 'https://2b29-156-223-91-190.ngrok-free.app/';
+  final String _baseUrl = 'https://68da-41-238-113-193.ngrok-free.app/';
   final String _path = 'api/v1/';
 
   ApiServices(this._dio);
@@ -26,8 +26,24 @@ class ApiServices {
     return response;
   }
 
-  Future<Response> get({required String endPoint}) async {
-    Response response = await _dio.get('$_baseUrl$_path$endPoint');
+  // Future<Response> get({required String endPoint}) async {
+  //   Response response = await _dio.get('$_baseUrl$_path$endPoint');
+  //   return response;
+  // }
+  // }
+
+  Future<Response> get({String? token, required String endPoint}) async {
+    Map<String, String> headers = {};
+
+    if (token != null) {
+      headers.addAll({'Authorization': 'Bearer $token'});
+    }
+
+    Response response = await _dio.get(
+      '$_baseUrl$_path$endPoint',
+      options: Options(headers: headers),
+    );
+
     return response;
   }
 }

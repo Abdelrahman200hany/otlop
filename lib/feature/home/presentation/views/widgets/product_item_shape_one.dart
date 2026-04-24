@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/custom_descount_text.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/restorant_logo.dart';
 
@@ -55,7 +56,7 @@ class ProductItemShapeOneGrid extends StatelessWidget {
                   top: -16,
 
                   // backgroundColor: Colors.white,
-                  child: ResturantLogo(),
+                  child: ResturantLogo(loge: Assets.imageResturant),
                 ),
                 Positioned(
                   top: 0,
@@ -109,7 +110,11 @@ class ProductItemShapeOneGrid extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(right: 8),
-            child: DescoundWidget(),
+            child: DescoundWidget(
+                              oldPrice: '200' ,
+
+              
+              productPrice: '300'),
           ),
         ],
       ),
@@ -118,7 +123,8 @@ class ProductItemShapeOneGrid extends StatelessWidget {
 }
 
 class ProductItemShapeOneList extends StatelessWidget {
-  const ProductItemShapeOneList({super.key});
+  const ProductItemShapeOneList({super.key, required this.productitem});
+  final ProductEntitiy productitem;
 
   @override
   Widget build(BuildContext context) {
@@ -142,10 +148,10 @@ class ProductItemShapeOneList extends StatelessWidget {
                 children: [
                   Container(
                     decoration: BoxDecoration(
-                      image: DecorationImage(
-                        image: AssetImage(Assets.imagePazzi),
-                        fit: BoxFit.fill,
-                      ),
+                      // image: DecorationImage(
+                      //   image: NetworkImage(productitem.foodImage!),
+                      //   fit: BoxFit.fill,
+                      // ),
                       borderRadius: BorderRadius.only(
                         topLeft: Radius.circular(8.0),
                         topRight: Radius.circular(8.0),
@@ -169,7 +175,7 @@ class ProductItemShapeOneList extends StatelessWidget {
                     top: -16,
 
                     // backgroundColor: Colors.white,
-                    child: ResturantLogo(),
+                    child: ResturantLogo(loge: Assets.imageResturant),
                   ),
                   Positioned(
                     top: 0,
@@ -204,7 +210,7 @@ class ProductItemShapeOneList extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 2, right: 4),
               child: Text(
-                'بيتزا 88 ',
+                productitem.resturantName ?? 'علي',
                 style: AppStyle.styleBold16(
                   context,
                 ).copyWith(color: const Color(0xFF949D9E)),
@@ -213,7 +219,8 @@ class ProductItemShapeOneList extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 2, bottom: 2, right: 4),
               child: Text(
-                'بيتزا مارجريتا و قليل من السلامي المدخن ',
+                productitem.resturantLocation ??
+                    'بيتزا مارجريتا و قليل من السلامي المدخن ',
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: AppStyle.styleSRegular16(
@@ -223,7 +230,10 @@ class ProductItemShapeOneList extends StatelessWidget {
             ),
             Padding(
               padding: const EdgeInsets.only(right: 8),
-              child: DescoundWidget(),
+              child: DescoundWidget(
+                oldPrice: productitem.oldPrice.toString() ,
+                productPrice: productitem.foodprice.toString(),
+              ),
             ),
           ],
         ),

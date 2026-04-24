@@ -24,10 +24,8 @@ class ServerFailure extends Failure {
         return ServerFailure('badCertificate with Api Server');
 
       case DioExceptionType.badResponse:
-        return ServerFailure.fromResonse(
-          dioException.response!.statusCode!,
-          dioException.response!.data,
-        );
+        return ServerFailure('خطا منك ');
+
       case DioExceptionType.cancel:
         return ServerFailure('Your request are canceled with Api Server');
 
@@ -39,12 +37,14 @@ class ServerFailure extends Failure {
     }
   }
 
-  factory ServerFailure.fromResonse(
-    int statusCode,
-    Map<String, dynamic> response,
-  ) {
+  factory ServerFailure.fromResonse(int statusCode, dynamic? response) {
+    final errorMessage =
+        response?['error']?['message'] ??
+        response?['message'] ??
+        'حدث خطأ غير متوقع $statusCode';
+
     if (statusCode == 400 || statusCode == 401 || statusCode == 403) {
-      return ServerFailure(response['error']['message']);
+      return ServerFailure(errorMessage);
     } else if (statusCode == 404) {
       return ServerFailure('Your Request Is Not Found');
     } else if (statusCode == 500) {

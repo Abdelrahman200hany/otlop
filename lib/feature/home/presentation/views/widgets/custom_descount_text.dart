@@ -2,15 +2,21 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 
 class DescoundWidget extends StatelessWidget {
-  const DescoundWidget({super.key});
+  const DescoundWidget({
+    super.key,
+    required this.productPrice,
+    required this.oldPrice,
+  });
 
+  final String productPrice;
+  final String oldPrice;
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
         Text(
-          '200',
+          productPrice,
 
           style: AppStyle.styleBold16(context).copyWith(color: Colors.black),
         ),
@@ -21,7 +27,7 @@ class DescoundWidget extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Text(
-                '200',
+                oldPrice,
                 style: AppStyle.styleSRegular13(
                   context,
                 ).copyWith(decoration: TextDecoration.lineThrough),

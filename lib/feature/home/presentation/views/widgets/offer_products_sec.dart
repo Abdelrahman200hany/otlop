@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:otlob/core/services/servies_locator.dart';
+import 'package:otlob/feature/home/domain/repo/home_repo.dart';
+import 'package:otlob/feature/home/presentation/manager/product_cubit/product_cubit.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/offer_products_sec_bloc_builder.dart';
 
 class OfferProductSec extends StatelessWidget {
@@ -6,6 +10,10 @@ class OfferProductSec extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const OfferProductSecBlocBuilder();
+    return BlocProvider(
+      create: (context) =>
+          ProductCubit(getIt.get<HomeRepo>())..getAllProdcuts(),
+      child: const OfferProductSecBlocBuilder(),
+    );
   }
 }

@@ -1,11 +1,11 @@
-
 import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_shape_one.dart';
 
 class SuggestionProductList extends StatelessWidget {
-  const SuggestionProductList({super.key});
-
+  const SuggestionProductList({super.key, required this.productList});
+  final List<ProductEntitiy> productList;
   @override
   Widget build(BuildContext context) {
     return SizedBox(
@@ -20,7 +20,7 @@ class SuggestionProductList extends StatelessWidget {
             onTap: () {
               Navigator.pushNamed(context, ProductItemDetailsView.routeName);
             },
-            child: ProductItemShapeOneList(),
+            child: ProductItemShapeOneList(productitem: productList[index]),
           ),
         ),
       ),

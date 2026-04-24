@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:otlob/core/utils/assets.dart';
 
 class ResturantLogo extends StatelessWidget {
-  const ResturantLogo({super.key});
-
+  const ResturantLogo({super.key, required this.loge});
+  final String loge;
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -11,10 +10,7 @@ class ResturantLogo extends StatelessWidget {
       width: 48,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(24),
-        image: DecorationImage(
-          image: AssetImage(Assets.imageResturant),
-          fit: BoxFit.fill,
-        ),
+        image: DecorationImage(image: AssetImage(loge), fit: BoxFit.fill),
       ),
     );
   }

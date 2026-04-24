@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_decoration.dart';
 import 'package:otlob/core/utils/app_style.dart';
+import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/restorant_logo.dart';
 
 class NotificationMessage extends StatelessWidget {
@@ -29,7 +30,7 @@ class NotificationMessage extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          ResturantLogo(),
+          ResturantLogo(loge: Assets.imageResturant),
           SizedBox(width: 5),
           Expanded(
             child: Text.rich(

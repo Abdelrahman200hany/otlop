@@ -12,7 +12,7 @@ class SignInView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (context) => SignInCubit(getIt.get<AuthRepo>()),
+      create: (context) => SignInCubit(getIt<AuthRepo>()),
       child: const SignInViewBodyBuilder(),
     );
   }

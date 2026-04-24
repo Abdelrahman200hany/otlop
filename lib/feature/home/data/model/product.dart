@@ -1,8 +1,7 @@
-import 'package:equatable/equatable.dart';
 import 'package:otlob/core/helpers/pharse_food_String_title.dart';
 import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 
-class Product extends Equatable {
+class Product {
   final int? id;
   final String? title;
   final String? authorName;
@@ -49,7 +48,8 @@ class Product extends Equatable {
     final parser = SynopsisParser(synopsis ?? '');
 
     return ProductEntitiy(
-      
+      resturantName: owner ?? 'عم سمير',
+
       foodImage: cover,
       resturantLoge: 'resturantLoge',
       foodTitle: parser.foodTitle,
@@ -57,7 +57,8 @@ class Product extends Equatable {
       resturantphoneNumber: parser.phoneNumber,
       resturantLocation: parser.location,
       resturantUrlLocation: '',
-      foodprice: double.tryParse(parser.oldPrice ?? '150'),
+      foodprice: double.tryParse(parser.price ?? '150'),
+      oldPrice: double.tryParse(parser.oldPrice ?? '150'),
       foodRating: rate,
     );
   }

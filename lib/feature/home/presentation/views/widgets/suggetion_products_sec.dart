@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/see_more_widget.dart';
@@ -24,7 +23,7 @@ class SuggetionProductSec extends StatelessWidget {
           ),
           Padding(
             padding: EdgeInsets.only(top: 18),
-            child: SuggestionProductList(),
+            child: SuggestionProductList(productList: []),
           ),
         ],
       ),

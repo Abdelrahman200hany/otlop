@@ -2,8 +2,10 @@ import 'dart:developer';
 
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
+import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/failure/faulire.dart';
 import 'package:otlob/core/services/api_services.dart';
+import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/feature/auth/data/model/user_model.dart';
 import 'package:otlob/feature/auth/domain/entity/user_entity.dart';
 import 'package:otlob/feature/auth/domain/repo/auth_repo.dart';
@@ -24,7 +26,7 @@ class AuthRepoImpl implements AuthRepo {
         data: userData,
         token: null,
       );
-      return const Right(null);
+      return Right(null);
     } on DioException catch (e) {
       log(
         'the error occurred in signupWithEmailAndPassword in AuthRepoImpl: $e',
@@ -50,6 +52,7 @@ class AuthRepoImpl implements AuthRepo {
         token: null,
       );
       String token = response.data['token'] as String;
+      Prefs.setString(kToken, token);
       return Right(token);
     } on DioException catch (e) {
       log(

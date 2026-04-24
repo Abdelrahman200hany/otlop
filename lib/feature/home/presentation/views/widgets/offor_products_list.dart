@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_shape_one.dart';
 
 class OfforProdcutslist extends StatelessWidget {
-  const OfforProdcutslist({super.key});
+  const OfforProdcutslist({super.key, required this.productList});
+  final List<ProductEntitiy> productList;
 
   @override
   Widget build(BuildContext context) {
@@ -12,18 +14,17 @@ class OfforProdcutslist extends StatelessWidget {
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
 
-        itemCount: 5,
+        itemCount: productList.length,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(
             onTap: () {
-              Navigator.pushNamed(context, ProductItemDetailsView.routeName);
+              Navigator.pushNamed(context, ProductItemDetailsView.routeName );
             },
-            child: ProductItemShapeOneList(),
+            child: ProductItemShapeOneList(productitem: productList[index]),
           ),
         ),
       ),
     );
   }
 }
-

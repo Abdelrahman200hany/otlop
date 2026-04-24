@@ -30,7 +30,7 @@ class _SignUPViewBodyState extends State<SignUPViewBody> {
     super.dispose();
   }
 
-  late String firstName, lastName, email, phone, password;
+  late String firstName, lastName, email, password;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -80,7 +80,7 @@ class _SignUPViewBodyState extends State<SignUPViewBody> {
                   validator: (value) => AppValidator.validatePassword(value),
 
                   onSaved: (value) {
-                    password = value!;
+                    password = value!.toString();
                   },
                   hint: 'كلمة المرور',
                 ),

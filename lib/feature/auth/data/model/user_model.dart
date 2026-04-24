@@ -30,9 +30,9 @@ class UserModel {
 
   Map<String, dynamic> toMap() {
     return {
+      'email': email,
       'firstname': firstname,
       'lastname': lastname,
-      'email': email,
       'password': password,
     };
   }
