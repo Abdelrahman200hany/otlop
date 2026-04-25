@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class ApiServices {
   final Dio _dio;
   // Replace with your API base URL
-  final String _baseUrl = 'https://68da-41-238-113-193.ngrok-free.app/';
+  final String _baseUrl = 'https://1469-41-238-113-193.ngrok-free.app/';
   final String _path = 'api/v1/';
 
   ApiServices(this._dio);

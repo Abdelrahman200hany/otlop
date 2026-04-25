@@ -110,11 +110,7 @@ class ProductItemShapeOneGrid extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(right: 8),
-            child: DescoundWidget(
-                              oldPrice: '200' ,
-
-              
-              productPrice: '300'),
+            child: DescoundWidget(oldPrice: '200', productPrice: '300'),
           ),
         ],
       ),
@@ -148,10 +144,16 @@ class ProductItemShapeOneList extends StatelessWidget {
                 children: [
                   Container(
                     decoration: BoxDecoration(
-                      // image: DecorationImage(
-                      //   image: NetworkImage(productitem.foodImage!),
-                      //   fit: BoxFit.fill,
-                      // ),
+                      image: DecorationImage(
+                        image: productitem.foodImage != null
+                            ? MemoryImage(
+                                productitem.foodImage!,
+
+                                // width: double.infinity,
+                              )
+                            : AssetImage(Assets.imagePasta),
+                        fit: BoxFit.fill,
+                      ),
                       borderRadius: BorderRadius.only(
                         topLeft: Radius.circular(8.0),
                         topRight: Radius.circular(8.0),
@@ -219,7 +221,7 @@ class ProductItemShapeOneList extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 2, bottom: 2, right: 4),
               child: Text(
-                productitem.resturantLocation ??
+                productitem.foodTitle ??
                     'بيتزا مارجريتا و قليل من السلامي المدخن ',
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
@@ -231,7 +233,7 @@ class ProductItemShapeOneList extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(right: 8),
               child: DescoundWidget(
-                oldPrice: productitem.oldPrice.toString() ,
+                oldPrice: productitem.oldPrice.toString(),
                 productPrice: productitem.foodprice.toString(),
               ),
             ),

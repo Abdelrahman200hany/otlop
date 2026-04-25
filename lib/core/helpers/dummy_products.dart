@@ -3,7 +3,7 @@ import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 
 class DummyProduct {
   static final ProductEntitiy product1 = ProductEntitiy(
-    foodImage: "https://example.com/food1.jpg",
+    foodImage:null,
     resturantLoge: Assets.imageResturant,
     foodTitle: "Burger",
     foodDescretion: "Delicious beef burger with cheese",

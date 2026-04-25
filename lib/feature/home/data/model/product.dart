@@ -1,3 +1,4 @@
+import 'package:otlob/core/helpers/base64_image.dart';
 import 'package:otlob/core/helpers/pharse_food_String_title.dart';
 import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 
@@ -50,7 +51,7 @@ class Product {
     return ProductEntitiy(
       resturantName: owner ?? 'عم سمير',
 
-      foodImage: cover,
+      foodImage: base64ToImage(cover),
       resturantLoge: 'resturantLoge',
       foodTitle: parser.foodTitle,
       foodDescretion: parser.foodTitle,
