@@ -5,7 +5,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 
 class Rating extends StatelessWidget {
-  const Rating({super.key});
+  const Rating({super.key, required this.rating});
+  final num rating;
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +15,7 @@ class Rating extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text(
-          '4.5',
+          '$rating',
           style: AppStyle.styleSRegular13(
             context,
           ).copyWith(color: AppColor.kRatingColor),

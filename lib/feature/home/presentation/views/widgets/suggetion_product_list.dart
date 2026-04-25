@@ -13,7 +13,7 @@ class SuggestionProductList extends StatelessWidget {
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
 
-        itemCount: 5,
+        itemCount: productList.length,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(

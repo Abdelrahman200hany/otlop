@@ -12,7 +12,7 @@ class ProductItemReviewDes extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.start,
       children: [
-        Rating(),
+        Rating(rating: 2,),
         SizedBox(width: 10),
         Text(
           '(+ 30)',

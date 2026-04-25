@@ -1,16 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
 
 class ProdcutItemShapeTwo extends StatelessWidget {
   const ProdcutItemShapeTwo({
     super.key,
+
     required this.containerHight,
+
+    required this.itemProduct,
     this.containerWidth = double.infinity,
   });
   final double containerHight;
   final double containerWidth;
+  final ProductEntitiy itemProduct;
 
   @override
   Widget build(BuildContext context) {
@@ -25,7 +30,13 @@ class ProdcutItemShapeTwo extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(8),
                 image: DecorationImage(
-                  image: AssetImage(Assets.imagePazzi),
+                  image: itemProduct.foodImage != null
+                      ? MemoryImage(
+                          itemProduct.foodImage!,
+
+                          // width: double.infinity,
+                        )
+                      : AssetImage(Assets.imagePasta),
                   fit: BoxFit.fill,
                 ),
               ),
@@ -34,13 +45,16 @@ class ProdcutItemShapeTwo extends StatelessWidget {
             Positioned(
               bottom: 10,
               left: 5,
-              child: Text('150', style: AppStyle.styleBold16(context)),
+              child: Text(
+                '${itemProduct.foodprice ?? 120}',
+                style: AppStyle.styleBold16(context),
+              ),
             ),
           ],
         ),
         SizedBox(height: 10),
         Text(
-          'بيتزا بالجبن ',
+          itemProduct.foodDescretion ?? 'بيتزا بالجبن ',
           style: AppStyle.styleSemiBold16(
             context,
           ).copyWith(color: Colors.black),
@@ -50,11 +64,14 @@ class ProdcutItemShapeTwo extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text('(124 تقيمات )', style: AppStyle.styleSRegular12(context)),
+            Text('(7 تقيمات )', style: AppStyle.styleSRegular12(context)),
             SizedBox(width: 2),
-            Text('روما بيتزا ', style: AppStyle.styleSRegular12(context)),
+            Text(
+              itemProduct.resturantName ?? "عم سمير ",
+              style: AppStyle.styleSRegular12(context),
+            ),
             SizedBox(width: 4),
-            Rating(),
+            Rating(rating: itemProduct.foodRating ?? 3),
           ],
         ),
       ],

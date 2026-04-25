@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
 
 class ProdcutItemShapethree extends StatelessWidget {
-  const ProdcutItemShapethree({super.key});
+  const ProdcutItemShapethree({super.key, required this.itemProduct});
+  final ProductEntitiy itemProduct;
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,13 @@ class ProdcutItemShapethree extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(12),
                 image: DecorationImage(
-                  image: AssetImage(Assets.imagePazzi),
+                  image: itemProduct.foodImage != null
+                      ? MemoryImage(
+                          itemProduct.foodImage!,
+
+                          // width: double.infinity,
+                        )
+                      : AssetImage(Assets.imagePasta),
                   fit: BoxFit.fill,
                 ),
               ),
@@ -31,12 +39,12 @@ class ProdcutItemShapethree extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'بيتزا التوت من جوش',
+                  itemProduct.foodDescretion ?? 'بيتزا التوت من جوش',
                   style: AppStyle.styleSemiBold18(context),
                 ),
                 SizedBox(height: 4),
                 Text(
-                  'مقهى الطعام الغربي',
+                  itemProduct.resturantName ?? 'عم سمير',
                   style: AppStyle.styleSRegular12(context),
                 ),
                 SizedBox(height: 8),
@@ -45,11 +53,11 @@ class ProdcutItemShapethree extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.start,
                   children: [
                     Text(
-                      '(124 تقيمات )',
+                      '(9 تقيمات )',
                       style: AppStyle.styleSRegular12(context),
                     ),
                     SizedBox(width: 10),
-                    Rating(),
+                    Rating(rating: itemProduct.foodRating ?? 4),
                   ],
                 ),
               ],

@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/product_item_details_view.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/most_popular_food_item.dart';
 
 class NewestProductItemsList extends StatelessWidget {
-  const NewestProductItemsList({super.key});
-
+  const NewestProductItemsList({super.key, required this.productList});
+  final List<ProductEntitiy> productList;
   @override
   Widget build(BuildContext context) {
     return SizedBox(
@@ -13,14 +14,18 @@ class NewestProductItemsList extends StatelessWidget {
       child: ListView.builder(
         physics: BouncingScrollPhysics(),
         scrollDirection: Axis.horizontal,
-        itemCount: 8,
+        itemCount: productList.length,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsets.only(left: 12),
           child: GestureDetector(
             onTap: () {
               Navigator.pushNamed(context, ProductItemDetailsView.routeName);
             },
-            child: ProdcutItemShapeTwo(containerHight: 90, containerWidth: 170),
+            child: ProdcutItemShapeTwo(
+              containerHight: 90,
+              containerWidth: 170,
+              itemProduct: productList[index],
+            ),
           ),
         ),
       ),
