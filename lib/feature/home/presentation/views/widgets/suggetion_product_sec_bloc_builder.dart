@@ -7,6 +7,7 @@ import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/see_more_widget.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/suggetion_product_list.dart';
 import 'package:skeletonizer/skeletonizer.dart';
+
 class SuggetionProductSecBlocBuilder extends StatelessWidget {
   const SuggetionProductSecBlocBuilder({super.key});
 
@@ -15,10 +16,7 @@ class SuggetionProductSecBlocBuilder extends StatelessWidget {
     return BlocConsumer<ProductCubit, ProductState>(
       listener: (context, state) {
         if (state is ProductFaulire) {
-          buildErrorSnackBar(
-            message: state.errorMessage,
-            context: context,
-          );
+          buildErrorSnackBar(message: state.errorMessage, context: context);
         }
       },
       builder: (context, state) {
@@ -34,26 +32,21 @@ class SuggetionProductSecBlocBuilder extends StatelessWidget {
                       Navigator.pushNamed(
                         context,
                         SeeAllProduct.routeName,
+                        arguments: state.productlist,
                       );
                     },
                   ),
                 ),
                 Padding(
                   padding: const EdgeInsets.only(top: 18),
-                  child: SuggestionProductList(
-                    productList: state.productlist, 
-                  ),
+                  child: SuggestionProductList(productList: state.productlist),
                 ),
               ],
             ),
           );
-        } 
-        else if (state is ProductFaulire) {
-          return SliverToBoxAdapter(
-            child: Text(state.errorMessage),
-          );
-        } 
-        else {
+        } else if (state is ProductFaulire) {
+          return SliverToBoxAdapter(child: Text(state.errorMessage));
+        } else {
           return Skeletonizer.sliver(
             child: SliverToBoxAdapter(
               child: Column(
@@ -63,10 +56,7 @@ class SuggetionProductSecBlocBuilder extends StatelessWidget {
                     child: SeeMoreCustomWidget(
                       moreSecText: 'مقترح لك',
                       onPressed: () {
-                        Navigator.pushNamed(
-                          context,
-                          SeeAllProduct.routeName,
-                        );
+                        Navigator.pushNamed(context, SeeAllProduct.routeName);
                       },
                     ),
                   ),

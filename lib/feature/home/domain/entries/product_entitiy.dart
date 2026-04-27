@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 class ProductEntitiy {
-  final String?
+  final String? quntity,
       resturantLoge,
       foodTitle,
       foodDescretion,
@@ -10,12 +10,11 @@ class ProductEntitiy {
       resturantUrlLocation,
       resturantName;
 
-
   final num? foodprice, foodRating, oldPrice;
-   final Uint8List? foodImage;
+  final Uint8List? foodImage;
 
   ProductEntitiy({
-
+    this.quntity,
     this.foodImage,
     this.resturantName,
 

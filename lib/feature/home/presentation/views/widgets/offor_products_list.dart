@@ -14,12 +14,16 @@ class OfforProdcutslist extends StatelessWidget {
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
 
-        itemCount: productList.length,
+        itemCount: productList.length-3,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(
             onTap: () {
-              Navigator.pushNamed(context, ProductItemDetailsView.routeName );
+              Navigator.pushNamed(
+                context,
+                ProductItemDetailsView.routeName,
+                arguments: productList[index],
+              );
             },
             child: ProductItemShapeOneList(productitem: productList[index]),
           ),

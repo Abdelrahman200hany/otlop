@@ -29,7 +29,11 @@ class MostRequestProductItemSecBlocBuilder extends StatelessWidget {
                   child: SeeMoreCustomWidget(
                     moreSecText: 'الاكثر طلبًا',
                     onPressed: () {
-                      Navigator.pushNamed(context, SeeAllProduct.routeName);
+                      Navigator.pushNamed(
+                        context,
+                        SeeAllProduct.routeName,
+                        arguments: state.productlist,
+                      );
                     },
                   ),
                 ),

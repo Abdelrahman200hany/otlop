@@ -4,7 +4,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/rating.dart';
 
 class ProductItemReviewDes extends StatelessWidget {
-  const ProductItemReviewDes({super.key});
+  const ProductItemReviewDes({super.key, required this.rating});
+  final num rating;
 
   @override
   Widget build(BuildContext context) {
@@ -12,10 +13,10 @@ class ProductItemReviewDes extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.start,
       children: [
-        Rating(rating: 2,),
+        Rating(rating: rating),
         SizedBox(width: 10),
         Text(
-          '(+ 30)',
+          '(+ 20)',
           style: AppStyle.styleSemiBold13(
             context,
           ).copyWith(color: const Color(0xff979899)),

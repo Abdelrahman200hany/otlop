@@ -7,7 +7,8 @@ import 'package:otlob/feature/home/presentation/views/widgets/custom_descount_te
 import 'package:otlob/feature/home/presentation/views/widgets/restorant_logo.dart';
 
 class ProductItemShapeOneGrid extends StatelessWidget {
-  const ProductItemShapeOneGrid({super.key});
+  const ProductItemShapeOneGrid({super.key, required this.productItem});
+  final ProductEntitiy productItem;
 
   @override
   Widget build(BuildContext context) {
@@ -30,7 +31,13 @@ class ProductItemShapeOneGrid extends StatelessWidget {
                 Container(
                   decoration: BoxDecoration(
                     image: DecorationImage(
-                      image: AssetImage(Assets.imagePazzi),
+                      image: productItem.foodImage != null
+                          ? MemoryImage(
+                              productItem.foodImage!,
+
+                              // width: double.infinity,
+                            )
+                          : AssetImage(Assets.imagePasta),
                       fit: BoxFit.fill,
                     ),
                     borderRadius: BorderRadius.only(
@@ -91,7 +98,7 @@ class ProductItemShapeOneGrid extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(top: 2, right: 4),
             child: Text(
-              'بيتزا 88 ',
+              productItem.resturantName ?? 'عم شلتت',
               style: AppStyle.styleBold16(
                 context,
               ).copyWith(color: const Color(0xFF949D9E)),
@@ -100,7 +107,8 @@ class ProductItemShapeOneGrid extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(top: 2, bottom: 2, right: 4),
             child: Text(
-              'بيتزا مارجريتا و قليل من السلامي المدخن ',
+              productItem.foodDescretion ??
+                  'بيتزا مارجريتا و قليل من السلامي المدخن ',
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: AppStyle.styleSRegular16(
@@ -108,10 +116,16 @@ class ProductItemShapeOneGrid extends StatelessWidget {
               ).copyWith(color: Colors.black),
             ),
           ),
+         
+
           Padding(
             padding: const EdgeInsets.only(right: 8),
-            child: DescoundWidget(oldPrice: '200', productPrice: '300'),
+            child: DescoundWidget(
+              oldPrice: '${productItem.foodprice ?? 200}',
+              productPrice: '${productItem.oldPrice ?? 200}',
+            ),
           ),
+          
         ],
       ),
     );
@@ -190,7 +204,7 @@ class ProductItemShapeOneList extends StatelessWidget {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Text(
-                            '30',
+                            '15',
                             style: AppStyle.styleSRegular13(
                               context,
                             ).copyWith(color: Colors.white),
@@ -230,6 +244,10 @@ class ProductItemShapeOneList extends StatelessWidget {
                 ).copyWith(color: Colors.black),
               ),
             ),
+            Expanded(
+              
+              child: SizedBox()),
+
             Padding(
               padding: const EdgeInsets.only(right: 8),
               child: DescoundWidget(
@@ -237,6 +255,7 @@ class ProductItemShapeOneList extends StatelessWidget {
                 productPrice: productitem.foodprice.toString(),
               ),
             ),
+            SizedBox(height: 4),
           ],
         ),
       ),

@@ -8,6 +8,7 @@ import 'package:otlob/feature/cart/presentation/views/cart_view.dart';
 import 'package:otlob/feature/catogry/presentation/views/catigry_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/check_out_view.dart';
 import 'package:otlob/feature/check_out/presentation/views/widgets/complete_order_seccess_view.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/home_view.dart';
 import 'package:otlob/feature/profile/presentaion/views/widgets/about_sec_profile_view.dart';
 import 'package:otlob/feature/profile/presentaion/views/widgets/my_orders_details_sec.dart';
@@ -53,10 +54,16 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
     case CatogryView.routeName:
       return MaterialPageRoute(builder: (context) => const CatogryView());
     case SeeAllProduct.routeName:
-      return MaterialPageRoute(builder: (context) => const SeeAllProduct());
+      return MaterialPageRoute(
+        builder: (context) => SeeAllProduct(
+          productList: settings.arguments as List<ProductEntitiy>,
+        ),
+      );
     case ProductItemDetailsView.routeName:
       return MaterialPageRoute(
-        builder: (context) => const ProductItemDetailsView(),
+        builder: (context) => ProductItemDetailsView(
+          producItem: settings.arguments as ProductEntitiy,
+        ),
       );
     case ProfileView.routeName:
       return MaterialPageRoute(builder: (context) => const ProfileView());

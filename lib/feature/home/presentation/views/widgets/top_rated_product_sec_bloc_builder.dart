@@ -7,6 +7,7 @@ import 'package:otlob/feature/home/presentation/views/see_all_product.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/see_more_widget.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/top_rated_product_list.dart';
 import 'package:skeletonizer/skeletonizer.dart';
+
 class TopRatedProductsSecBlocBuilder extends StatelessWidget {
   const TopRatedProductsSecBlocBuilder({super.key});
 
@@ -15,13 +16,8 @@ class TopRatedProductsSecBlocBuilder extends StatelessWidget {
     return BlocConsumer<ProductCubit, ProductState>(
       listener: (context, state) {
         if (state is ProductFaulire) {
-          buildErrorSnackBar(
-            message: state.errorMessage,
-            context: context,
-          );
+          buildErrorSnackBar(message: state.errorMessage, context: context);
         }
-
-   
       },
       builder: (context, state) {
         if (state is ProductSuccess) {
@@ -36,6 +32,7 @@ class TopRatedProductsSecBlocBuilder extends StatelessWidget {
                       Navigator.pushNamed(
                         context,
                         SeeAllProduct.routeName,
+                        arguments: state.productlist,
                       );
                     },
                   ),
@@ -47,9 +44,7 @@ class TopRatedProductsSecBlocBuilder extends StatelessWidget {
             ],
           );
         } else if (state is ProductFaulire) {
-          return SliverToBoxAdapter(
-            child: Text(state.errorMessage),
-          );
+          return SliverToBoxAdapter(child: Text(state.errorMessage));
         } else {
           return Skeletonizer.sliver(
             child: SliverMainAxisGroup(
@@ -60,17 +55,12 @@ class TopRatedProductsSecBlocBuilder extends StatelessWidget {
                     child: SeeMoreCustomWidget(
                       moreSecText: 'الأكثر تقييمًا',
                       onPressed: () {
-                        Navigator.pushNamed(
-                          context,
-                          SeeAllProduct.routeName,
-                        );
+                        Navigator.pushNamed(context, SeeAllProduct.routeName);
                       },
                     ),
                   ),
                 ),
-                TopRatedProductList(
-                  productList: DummyProduct.dummyProductList,
-                ),
+                TopRatedProductList(productList: DummyProduct.dummyProductList),
               ],
             ),
           );

@@ -18,7 +18,11 @@ class SuggestionProductList extends StatelessWidget {
           padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(
             onTap: () {
-              Navigator.pushNamed(context, ProductItemDetailsView.routeName);
+              Navigator.pushNamed(
+                context,
+                ProductItemDetailsView.routeName,
+                arguments: productList[index],
+              );
             },
             child: ProductItemShapeOneList(productitem: productList[index]),
           ),

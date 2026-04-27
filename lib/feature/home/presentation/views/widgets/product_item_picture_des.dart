@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/assets.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/notice_tag_widget.dart';
 
 class ProductItemPicDes extends StatelessWidget {
-  const ProductItemPicDes({super.key});
+  const ProductItemPicDes({super.key, required this.productitem});
+  final ProductEntitiy productitem;
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +18,13 @@ class ProductItemPicDes extends StatelessWidget {
           height: MediaQuery.sizeOf(context).height * 0.35,
           decoration: BoxDecoration(
             image: DecorationImage(
-              image: AssetImage(Assets.imageDetailsItem),
+              image: productitem.foodImage != null
+                  ? MemoryImage(
+                      productitem.foodImage!,
+
+                      // width: double.infinity,
+                    )
+                  : AssetImage(Assets.imagePasta),
               fit: BoxFit.fill,
             ),
           ),
@@ -56,7 +64,7 @@ class ProductItemPicDes extends StatelessWidget {
             titleColor: Colors.white,
             backGroundcolor: AppColor.kPrimaryColor,
             icons: Icons.shopping_bag_rounded,
-            title: 'خمس وجبات فقط ',
+            title: '${productitem.quntity} وجبات فقط ',
           ),
         ),
         Positioned(

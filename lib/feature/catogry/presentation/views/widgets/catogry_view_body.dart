@@ -45,7 +45,7 @@ class CatogryViewBody extends StatelessWidget {
               ),
             ),
 
-            SeeAllProductsList(),
+            // SeeAllProductsList(),
           ],
         ),
       ),

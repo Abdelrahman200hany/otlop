@@ -34,7 +34,7 @@ class NewestproductsItemSecBlocBuilder extends StatelessWidget {
                     onPressed: () {
                       Navigator.pushNamed(
                         context,
-                        SeeAllProduct.routeName,
+                        SeeAllProduct.routeName ,    arguments: state.productlist,
                       );
                     },
                   ),

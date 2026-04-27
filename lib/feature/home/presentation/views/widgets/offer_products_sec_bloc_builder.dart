@@ -36,7 +36,11 @@ class OfferProductSecBlocBuilder extends StatelessWidget {
                     moreSecText: 'عروض لفترة محدودة',
 
                     onPressed: () {
-                      Navigator.pushNamed(context, SeeAllProduct.routeName);
+                      Navigator.pushNamed(
+                        context,
+                        SeeAllProduct.routeName,
+                        arguments: state.productlist,
+                      );
                     },
                   ),
                 ),

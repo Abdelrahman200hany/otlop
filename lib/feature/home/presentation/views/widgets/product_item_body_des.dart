@@ -1,23 +1,30 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_style.dart';
+import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_extra_data_des.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_header_des.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_review_des.dart';
 
 class ProductItemBodyDes extends StatelessWidget {
-  const ProductItemBodyDes({super.key});
+  const ProductItemBodyDes({super.key, required this.productitem});
+  final ProductEntitiy productitem;
 
   @override
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        ProductItemHeaderDes(),
+        ProductItemHeaderDes(
+          resturantName: productitem.resturantName ?? 'عم سمير',
+          resturantPrice: productitem.foodprice ?? 120,
+        ),
         SizedBox(height: 16),
-        ProductItemReviewDes(),
+        ProductItemReviewDes(rating: productitem.foodRating ?? 4),
         SizedBox(height: 16),
         Text(
-          'تشمل الوجبه صدر من الدجاج الطازج و الارز مع اضافه السطلطات الجانبيه مع العيش ',
+          productitem.foodDescretion ??
+              'تشمل الوجبه صدر من الدجاج الطازج و الارز مع اضافه السطلطات الجانبيه مع العيش ',
+
           style: AppStyle.styleSemiBold13(
             context,
           ).copyWith(color: const Color(0xff979899)),
@@ -33,12 +40,12 @@ class ProductItemBodyDes extends StatelessWidget {
         ),
         ProductItemBodyExtraDataDes(
           title: 'الموقع',
-          subTitle: 'الدقي بجوار بنك  فيصل',
+          subTitle: '${productitem.resturantLocation} بجوار بنك فيصل الاسلامي ',
           icon: Icons.location_on_outlined,
         ),
         ProductItemBodyExtraDataDes(
           title: 'التواصل',
-          subTitle: '01124621027',
+          subTitle: '${productitem.resturantphoneNumber}',
           icon: Icons.call,
         ),
       ],

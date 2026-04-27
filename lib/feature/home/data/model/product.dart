@@ -50,7 +50,7 @@ class Product {
 
     return ProductEntitiy(
       resturantName: owner ?? 'عم سمير',
-
+      quntity: authorName ?? '5',
       foodImage: base64ToImage(cover),
       resturantLoge: 'resturantLoge',
       foodTitle: parser.foodTitle,

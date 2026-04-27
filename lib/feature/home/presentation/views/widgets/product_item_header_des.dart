@@ -2,12 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_color.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
-import 'package:otlob/core/widgets/increment_and_decrement_custom_widget.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/restorant_logo.dart';
 
 class ProductItemHeaderDes extends StatelessWidget {
-  const ProductItemHeaderDes({super.key});
-
+  const ProductItemHeaderDes({
+    super.key,
+    required this.resturantName,
+    required this.resturantPrice,
+  });
+  final String resturantName;
+  final num resturantPrice;
   @override
   Widget build(BuildContext context) {
     return Row(
@@ -23,7 +27,7 @@ class ProductItemHeaderDes extends StatelessWidget {
 
               children: [
                 Text(
-                  'مطعم التيكيه ',
+                  resturantName,
                   style: AppStyle.styleSemiBold13(
                     context,
                   ).copyWith(color: AppColor.ksecondaryColor),
@@ -38,7 +42,7 @@ class ProductItemHeaderDes extends StatelessWidget {
                 ),
                 SizedBox(width: 5),
                 Text(
-                  '200 جنيه',
+                  '${resturantPrice.toInt()} جنيه',
                   style: AppStyle.styleSemiBold13(
                     context,
                   ).copyWith(color: AppColor.ksecondaryColor),
@@ -47,7 +51,7 @@ class ProductItemHeaderDes extends StatelessWidget {
             ),
           ),
         ),
-        IncrementAndDecrementProductitem(),
+        // IncrementAndDecrementProductitem(),
       ],
     );
   }
