@@ -49,6 +49,7 @@ class Product {
     final parser = SynopsisParser(synopsis ?? '');
 
     return ProductEntitiy(
+      productId: id??20,
       resturantName: owner ?? 'عم سمير',
       quntity: authorName ?? '5',
       foodImage: base64ToImage(cover),

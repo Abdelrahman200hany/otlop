@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:otlob/feature/cart/presentation/manager/cart_item/cart_item_cubit.dart';
 import 'package:otlob/feature/cart/presentation/views/widgets/cart_view_body.dart';
 
 class CartView extends StatelessWidget {
@@ -7,6 +9,9 @@ class CartView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const CartViewBody();
+    return BlocProvider(
+      create: (context) => CartItemCubit(),
+      child: const CartViewBody(),
+    );
   }
 }

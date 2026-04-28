@@ -7,6 +7,7 @@ import 'package:otlob/core/services/bloc_observer.dart';
 import 'package:otlob/core/services/servies_locator.dart';
 import 'package:otlob/core/services/shared_preferense_singleton.dart';
 import 'package:otlob/core/utils/app_color.dart';
+import 'package:otlob/feature/cart/presentation/manager/cart_cubit/cart_cubit.dart';
 import 'package:otlob/feature/splash/presentation/views/splash_view.dart';
 
 import 'package:otlob/generated/l10n.dart';
@@ -31,25 +32,28 @@ class Otlop extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      // locale: DevicePreview.locale(context),
-      builder: DevicePreview.appBuilder,
+    return BlocProvider(
+      create: (context) => CartCubit(),
+      child: MaterialApp(
+        // locale: DevicePreview.locale(context),
+        builder: DevicePreview.appBuilder,
 
-      localizationsDelegates: [
-        S.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      supportedLocales: S.delegate.supportedLocales,
-      locale: Locale('ar'),
-      debugShowCheckedModeBanner: false,
+        localizationsDelegates: [
+          S.delegate,
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
+        supportedLocales: S.delegate.supportedLocales,
+        locale: Locale('ar'),
+        debugShowCheckedModeBanner: false,
 
-      onGenerateRoute: onGenerateRoute,
-      initialRoute: SplashView.routeName,
-      theme: ThemeData(
-        colorScheme: ColorScheme.light(primary: AppColor.kPrimaryColor),
-        scaffoldBackgroundColor: Colors.white,
+        onGenerateRoute: onGenerateRoute,
+        initialRoute: SplashView.routeName,
+        theme: ThemeData(
+          colorScheme: ColorScheme.light(primary: AppColor.kPrimaryColor),
+          scaffoldBackgroundColor: Colors.white,
+        ),
       ),
     );
   }

@@ -10,10 +10,11 @@ class ProductEntitiy {
       resturantUrlLocation,
       resturantName;
 
-  final num? foodprice, foodRating, oldPrice;
+  final num? foodprice, foodRating, oldPrice, productId;
   final Uint8List? foodImage;
 
   ProductEntitiy({
+    this.productId,
     this.quntity,
     this.foodImage,
     this.resturantName,
