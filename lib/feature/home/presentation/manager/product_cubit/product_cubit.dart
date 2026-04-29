@@ -17,24 +17,42 @@ class ProductCubit extends Cubit<ProductState> {
       prodcuts,
     ) {
       productslist = prodcuts;
+
       emit((ProductSuccess(prodcuts)));
     });
   }
 
-
   void searchProducts(String query) {
-  if (query.isEmpty) {
-    emit(ProductSuccess(productslist));
-    return;
+    if (query.isEmpty) {
+      emit(ProductSuccess(productslist));
+      return;
+    }
+
+    final filteredProducts = productslist.where((product) {
+      return product.foodTitle!.toLowerCase().contains(query.toLowerCase());
+    }).toList();
+
+    emit(ProductSuccess(filteredProducts));
   }
 
-  final filteredProducts = productslist.where((product) {
+  void sortPriceLowToHigh() {
+    final sortedList = List<ProductEntitiy>.from(productslist)
+      ..sort((a, b) => (a.foodprice ?? 0).compareTo(b.foodprice ?? 0));
 
-    return product.foodTitle!
-        .toLowerCase()
-        .contains(query.toLowerCase());
-  }).toList();
+    emit(ProductSuccess(sortedList));
+  }
 
-  emit(ProductSuccess(filteredProducts));
-}
+  void sortPriceHighToLow() {
+    final sortedList = List<ProductEntitiy>.from(productslist)
+      ..sort((a, b) => (b.foodprice ?? 0).compareTo(a.foodprice ?? 0));
+
+    emit(ProductSuccess(sortedList));
+  }
+
+  void sortByRating() {
+    final sortedList = List<ProductEntitiy>.from(productslist)
+      ..sort((a, b) => (b.foodRating ?? 0).compareTo(a.foodRating ?? 0));
+
+    emit(ProductSuccess(sortedList));
+  }
 }

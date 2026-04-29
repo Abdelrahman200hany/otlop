@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:otlob/core/consts/consts.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
 import 'package:otlob/feature/catogry/presentation/views/widgets/build_model_bottom_sheet.dart';
+import 'package:otlob/feature/catogry/presentation/views/widgets/catogry_list_bloc_builder.dart';
 import 'package:otlob/feature/catogry/presentation/views/widgets/filter_catogry.dart';
 import 'package:otlob/feature/catogry/presentation/views/widgets/catogry_item_filttering_list.dart';
-import 'package:otlob/feature/home/presentation/views/widgets/see_all_product_list.dart';
+import 'package:otlob/feature/home/presentation/manager/product_cubit/product_cubit.dart';
 
 class CatogryViewBody extends StatelessWidget {
   const CatogryViewBody({super.key});
@@ -30,6 +32,7 @@ class CatogryViewBody extends StatelessWidget {
 
                 child: FilerCatogry(
                   onTap: () {
+                     final cubit = context.read<ProductCubit>();
                     showModalBottomSheet(
                       context: context,
                       shape: RoundedRectangleBorder(
@@ -38,14 +41,17 @@ class CatogryViewBody extends StatelessWidget {
                           topRight: Radius.circular(16),
                         ),
                       ),
-                      builder: (context) => BuildModelBottomSheet(),
+                      builder: (_) => BlocProvider.value(
+      value: cubit,
+      child: BuildModelBottomSheet(),
+    ),
                     );
                   },
                 ),
               ),
             ),
 
-            // SeeAllProductsList(),
+            CatogryListBlocBuilder(),
           ],
         ),
       ),
