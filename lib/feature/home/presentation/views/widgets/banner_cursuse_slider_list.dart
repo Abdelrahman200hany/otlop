@@ -2,6 +2,7 @@ import 'package:carousel_slider/carousel_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/banner_list.dart';
 import 'package:otlob/feature/on_boarding/presentation/views/widgets/doits_list.dart';
+import 'package:skeletonizer/skeletonizer.dart';
 
 class BannerCarsuselSliderLsit extends StatefulWidget {
   const BannerCarsuselSliderLsit({super.key});
@@ -16,24 +17,44 @@ class _BannerCarsuselSliderLsitState extends State<BannerCarsuselSliderLsit> {
       CarouselSliderController();
 
   int currentIndex = 0;
+  bool enabled = true;
+  @override
+  void initState() {
+    super.initState();
+    loadData();
+  }
+
+  Future<void> loadData() async {
+    await Future.delayed(const Duration(seconds: 4));
+
+    setState(() {
+      enabled = false;
+    });
+  }
 
   @override
+  @override
   Widget build(BuildContext context) {
-    return Column(
-      mainAxisAlignment: MainAxisAlignment.start,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        BannerCarsuselSlide(
-          carouselSliderController: carouselSliderController,
-          index: (int value) {
-            currentIndex = value;
-            setState(() {});
-          },
-        ),
+    return Skeletonizer(
+      enabled: enabled,
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          BannerCarsuselSlide(
+            carouselSliderController: carouselSliderController,
+            index: (int value) {
+              currentIndex = value;
+              setState(() {});
+            },
+          ),
 
-        SizedBox(height: 10),
-        DoitsList(isActive: currentIndex, itemsListcounter: 3),
-      ],
+          SizedBox(height: 10),
+          DoitsList(isActive: currentIndex, itemsListcounter: 3),
+        ],
+      ),
     );
   }
+
+
 }

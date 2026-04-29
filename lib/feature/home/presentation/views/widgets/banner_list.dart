@@ -38,14 +38,14 @@ class _BannerCarsuselSlideState extends State<BannerCarsuselSlide> {
         },
       ),
 
-      itemCount: 3,
+      itemCount: imagelist.length,
       itemBuilder: (context, index, realIndex) => Padding(
         padding: const EdgeInsets.symmetric(horizontal: 4),
         child: Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(12),
             image: DecorationImage(
-              image: AssetImage(Assets.imageAdvertisementItem),
+              image: AssetImage(imagelist[index]),
               fit: BoxFit.cover,
             ),
           ),
@@ -53,4 +53,11 @@ class _BannerCarsuselSlideState extends State<BannerCarsuselSlide> {
       ),
     );
   }
+
+  List<String> imagelist = [
+    Assets.imageSliderone,
+
+    Assets.imageSlidertwo,
+    Assets.imageSliderthree,
+  ];
 }

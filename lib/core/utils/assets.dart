@@ -1,11 +1,10 @@
 // ignore_for_file: prefer_single_quotes
 class Assets {
   Assets._();
-
+  
   /// Assets for imageAdvertisementItem
   /// assets/image/AdvertisementItem.png
-  static const String imageAdvertisementItem =
-      "assets/image/AdvertisementItem.png";
+  static const String imageAdvertisementItem = "assets/image/AdvertisementItem.png";
 
   /// Assets for imageBoldCatogy
   /// assets/image/bold/catogy.svg
@@ -17,8 +16,7 @@ class Assets {
 
   /// Assets for imageBoldShoppingCart
   /// assets/image/bold/shopping-cart.svg
-  static const String imageBoldShoppingCart =
-      "assets/image/bold/shopping-cart.svg";
+  static const String imageBoldShoppingCart = "assets/image/bold/shopping-cart.svg";
 
   /// Assets for imageBoldUser
   /// assets/image/bold/user.svg
@@ -98,8 +96,7 @@ class Assets {
 
   /// Assets for imageOutlineShoppingCart
   /// assets/image/outline/shopping-cart.svg
-  static const String imageOutlineShoppingCart =
-      "assets/image/outline/shopping-cart.svg";
+  static const String imageOutlineShoppingCart = "assets/image/outline/shopping-cart.svg";
 
   /// Assets for imageOutlineUser
   /// assets/image/outline/user.svg
@@ -119,8 +116,7 @@ class Assets {
 
   /// Assets for imageProfileArrowRight
   /// assets/image/profile/arrow-right.svg
-  static const String imageProfileArrowRight =
-      "assets/image/profile/arrow-right.svg";
+  static const String imageProfileArrowRight = "assets/image/profile/arrow-right.svg";
 
   /// Assets for imageProfileBox
   /// assets/image/profile/box.svg
@@ -128,8 +124,7 @@ class Assets {
 
   /// Assets for imageProfileEmptyWallet
   /// assets/image/profile/empty-wallet.svg
-  static const String imageProfileEmptyWallet =
-      "assets/image/profile/empty-wallet.svg";
+  static const String imageProfileEmptyWallet = "assets/image/profile/empty-wallet.svg";
 
   /// Assets for imageProfileGlobal
   /// assets/image/profile/global.svg
@@ -141,18 +136,15 @@ class Assets {
 
   /// Assets for imageProfileInfoCircle
   /// assets/image/profile/info-circle.svg
-  static const String imageProfileInfoCircle =
-      "assets/image/profile/info-circle.svg";
+  static const String imageProfileInfoCircle = "assets/image/profile/info-circle.svg";
 
   /// Assets for imageProfileMagicpen
   /// assets/image/profile/magicpen.svg
-  static const String imageProfileMagicpen =
-      "assets/image/profile/magicpen.svg";
+  static const String imageProfileMagicpen = "assets/image/profile/magicpen.svg";
 
   /// Assets for imageProfileNotification
   /// assets/image/profile/notification.svg
-  static const String imageProfileNotification =
-      "assets/image/profile/notification.svg";
+  static const String imageProfileNotification = "assets/image/profile/notification.svg";
 
   /// Assets for imageProfileUser
   /// assets/image/profile/user.svg
@@ -168,13 +160,23 @@ class Assets {
 
   /// Assets for imageSeccessOrderRequest
   /// assets/image/seccess_order_request.svg
-  static const String imageSeccessOrderRequest =
-      "assets/image/seccess_order_request.svg";
+  static const String imageSeccessOrderRequest = "assets/image/seccess_order_request.svg";
+
+  /// Assets for imageSliderone
+  /// assets/image/sliderone.png
+  static const String imageSliderone = "assets/image/sliderone.png";
+
+  /// Assets for imageSliderthree
+  /// assets/image/sliderthree.png
+  static const String imageSliderthree = "assets/image/sliderthree.png";
+
+  /// Assets for imageSlidertwo
+  /// assets/image/slidertwo.png
+  static const String imageSlidertwo = "assets/image/slidertwo.png";
 
   /// Assets for imageSocialIconsGoogle
   /// assets/image/SocialIconsGoogle.svg
-  static const String imageSocialIconsGoogle =
-      "assets/image/SocialIconsGoogle.svg";
+  static const String imageSocialIconsGoogle = "assets/image/SocialIconsGoogle.svg";
 
   /// Assets for imageStartRating
   /// assets/image/start_rating.svg
@@ -184,3 +186,4 @@ class Assets {
   /// assets/image/Visa.svg
   static const String imageVisa = "assets/image/Visa.svg";
 }
+
