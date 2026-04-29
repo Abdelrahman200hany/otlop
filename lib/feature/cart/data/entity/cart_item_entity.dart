@@ -1,6 +1,8 @@
+import 'package:equatable/equatable.dart';
 import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 
-class CartItemEntity {
+// ignore: must_be_immutable
+class CartItemEntity extends Equatable {
   final ProductEntitiy productEntitiyCartItem;
   int quntity;
 
@@ -16,7 +18,11 @@ class CartItemEntity {
     }
   }
 
-  num calTotalPrice() {
-    return productEntitiyCartItem.foodprice ?? 0 * quntity;
+  num calItemTotalPrice() {
+    return productEntitiyCartItem.foodprice! * quntity;
   }
+
+
+  @override
+  List<Object?> get props => [productEntitiyCartItem];
 }

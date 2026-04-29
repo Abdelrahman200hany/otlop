@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:otlob/core/utils/app_color.dart';
 
-class CounterCustomWidget extends StatelessWidget {
-  const CounterCustomWidget({super.key, this.isIncrement = true, this.onTap});
+class CounterButtom extends StatelessWidget {
+  const CounterButtom({super.key, this.isIncrement = true, this.onTap});
   final bool isIncrement;
   final void Function()? onTap;
 

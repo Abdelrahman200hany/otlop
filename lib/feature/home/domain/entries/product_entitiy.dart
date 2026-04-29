@@ -1,6 +1,8 @@
 import 'dart:typed_data';
 
-class ProductEntitiy {
+import 'package:equatable/equatable.dart';
+
+class ProductEntitiy  extends Equatable {
   final String? quntity,
       resturantLoge,
       foodTitle,
@@ -29,4 +31,8 @@ class ProductEntitiy {
     this.foodprice,
     this.foodRating,
   });
+  
+  @override
+  // TODO: implement props
+  List<Object?> get props => [productId];
 }

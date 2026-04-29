@@ -40,8 +40,12 @@ class CartEntity {
   num calTotalPrice() {
     num totalPrice = 0;
     for (var item in itemsList) {
-      totalPrice += item.calTotalPrice();
+      totalPrice += item.calItemTotalPrice();
     }
     return totalPrice;
+  }
+
+  num calTotalPriceWithDelivery() {
+    return calTotalPrice() + 12;
   }
 }
