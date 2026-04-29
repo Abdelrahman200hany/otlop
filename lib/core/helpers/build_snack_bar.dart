@@ -9,7 +9,10 @@ void buildErrorSnackBar({
   ScaffoldMessenger.of(context)
     ..removeCurrentSnackBar()
     ..showSnackBar(
+      
       SnackBar(
+                duration: Duration(seconds: 1,milliseconds: 600),
+
         margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
 
         behavior: SnackBarBehavior.floating,
@@ -32,6 +35,7 @@ void buildSuccessSnackBar({
     ..removeCurrentSnackBar()
     ..showSnackBar(
       SnackBar(
+        duration: Duration(seconds: 1,milliseconds: 600),
         margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
 
         behavior: SnackBarBehavior.floating,

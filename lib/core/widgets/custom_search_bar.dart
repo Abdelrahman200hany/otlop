@@ -5,7 +5,8 @@ import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 
 class CustomSearchBar extends StatelessWidget {
-  const CustomSearchBar({super.key});
+  const CustomSearchBar({super.key, this.onChanged});
+  final void Function(String)? onChanged;
 
   @override
   Widget build(BuildContext context) {
@@ -15,6 +16,7 @@ class CustomSearchBar extends StatelessWidget {
         shadowColor: Colors.black.withValues(alpha: 0.2),
         elevation: 1.5,
         child: TextField(
+          onChanged: onChanged,
           decoration: InputDecoration(
             hintText: 'ابحث عن.......',
             hintStyle: AppStyle.styleSRegular13(context),

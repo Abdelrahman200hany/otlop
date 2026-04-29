@@ -1,9 +1,6 @@
 part of 'product_cubit.dart';
 
-sealed class ProductState extends Equatable {
-  @override
-  List<Object> get props => [];
-}
+sealed class ProductState  {}
 
 final class ProductInitial extends ProductState {}
 
