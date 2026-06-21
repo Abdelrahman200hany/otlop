@@ -11,16 +11,18 @@ class ProductItemBodyExtraDataDes extends StatelessWidget {
     required this.icon,
     this.wantedArrow = true,
     required this.subTitle,
+    this.onTap,
   });
   final String title, subTitle;
 
   final IconData icon;
   final bool wantedArrow;
+final void Function()? onTap;
 
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: () {},
+      onTap: onTap,
       child: Column(
         mainAxisAlignment: MainAxisAlignment.start,
         crossAxisAlignment: CrossAxisAlignment.start,

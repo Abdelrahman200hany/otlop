@@ -14,7 +14,7 @@ class OfforProdcutslist extends StatelessWidget {
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
 
-        itemCount: productList.length-3,
+        itemCount: productList.length-2,
         itemBuilder: (context, index) => Padding(
           padding: EdgeInsetsGeometry.only(left: 8),
           child: GestureDetector(

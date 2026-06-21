@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:otlob/core/helpers/url_lancher.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/feature/home/domain/entries/product_entitiy.dart';
 import 'package:otlob/feature/home/presentation/views/widgets/product_item_extra_data_des.dart';
@@ -32,18 +33,24 @@ class ProductItemBodyDes extends StatelessWidget {
 
         SizedBox(height: 16),
         ProductItemBodyExtraDataDes(
+         
           title: 'وقت الاستلام',
           subTitle: 'من الساعه 8 صابحا ال 12 ظهرا',
           icon: Icons.alarm,
 
           wantedArrow: false,
         ),
-        ProductItemBodyExtraDataDes(
+        ProductItemBodyExtraDataDes(   onTap: () {
+            UrlLauncherHelper.openUrl(productitem.resturantUrlLocation);
+          },
           title: 'الموقع',
           subTitle: '${productitem.resturantLocation} بجوار بنك فيصل الاسلامي ',
           icon: Icons.location_on_outlined,
         ),
         ProductItemBodyExtraDataDes(
+          onTap: () {
+            UrlLauncherHelper.makePhoneCall('${productitem.resturantphoneNumber}');
+          },
           title: 'التواصل',
           subTitle: '${productitem.resturantphoneNumber}',
           icon: Icons.call,

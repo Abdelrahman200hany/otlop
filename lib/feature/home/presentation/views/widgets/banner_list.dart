@@ -58,6 +58,6 @@ class _BannerCarsuselSlideState extends State<BannerCarsuselSlide> {
     Assets.imageSliderone,
 
     Assets.imageSlidertwo,
-    Assets.imageSliderthree,
+    Assets.imageSliderThere,
   ];
 }

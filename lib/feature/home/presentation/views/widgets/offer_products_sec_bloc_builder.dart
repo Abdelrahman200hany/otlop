@@ -18,12 +18,12 @@ class OfferProductSecBlocBuilder extends StatelessWidget {
         if (state is ProductFaulire) {
           buildErrorSnackBar(message: state.errorMessage, context: context);
         }
-        if (state is ProductSuccess) {
-          buildErrorSnackBar(
-            message: ' ${state.productlist.length}',
-            context: context,
-          );
-        }
+        // if (state is ProductSuccess) {
+        //   buildErrorSnackBar(
+        //     message: ' ${state.productlist.length}',
+        //     context: context,
+        //   );
+        // }
       },
       builder: (context, state) {
         if (state is ProductSuccess) {

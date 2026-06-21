@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:otlob/core/consts/consts.dart';
+import 'package:otlob/core/setting/manager/cubit/change_light_theme_cubit.dart';
 import 'package:otlob/core/utils/app_style.dart';
 import 'package:otlob/core/utils/assets.dart';
 import 'package:otlob/core/widgets/custom_app_bar.dart';
@@ -71,6 +73,9 @@ class ProfileViewBody extends StatelessWidget {
                 image: Assets.imageProfileGlobal,
               ),
               CustomProfileSecDetailswithSwitchBottom(
+                onTap: () {
+                  context.read<ThemeCubit>().toggleTheme(); 
+                },
                 image: Assets.imageProfileMagicpen,
                 title: 'الوضع',
               ),

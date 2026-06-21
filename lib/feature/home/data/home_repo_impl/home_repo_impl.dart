@@ -21,10 +21,11 @@ class HomeRepoImpl extends HomeRepo {
   Future<Either<Failure, List<ProductEntitiy>>> getAllProduct() async {
     try {
       Response reponse = await apiServices.get(
-        token: token,
+        token: Prefs.getString(kToken),
+        // token: token,
         endPoint: 'books/search?page=0&size=10&title=sell',
       );
-      // ask ahmed if sell in data return type is right /   books?page=0&size=10&title=SELL / 
+      // ask ahmed if sell in data return type is right /   books?page=0&size=10&title=SELL /
       Map<String, dynamic> data = reponse.data;
       List<ProductEntitiy> productsList = [];
       // get the pramater name from the map to access the list

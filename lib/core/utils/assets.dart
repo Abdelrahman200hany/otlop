@@ -162,13 +162,13 @@ class Assets {
   /// assets/image/seccess_order_request.svg
   static const String imageSeccessOrderRequest = "assets/image/seccess_order_request.svg";
 
+  /// Assets for imageSliderThere
+  /// assets/image/sliderThere.png
+  static const String imageSliderThere = "assets/image/sliderThere.png";
+
   /// Assets for imageSliderone
   /// assets/image/sliderone.png
   static const String imageSliderone = "assets/image/sliderone.png";
-
-  /// Assets for imageSliderthree
-  /// assets/image/sliderthree.png
-  static const String imageSliderthree = "assets/image/sliderthree.png";
 
   /// Assets for imageSlidertwo
   /// assets/image/slidertwo.png
